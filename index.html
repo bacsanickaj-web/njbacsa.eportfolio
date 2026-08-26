@@ -1,0 +1,1930 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nicka Jane Bacsa | Administrative & Operations Virtual Assistant</title>
+
+  <!-- Primary Meta Tags -->
+  <meta name="title" content="Nicka Jane Bacsa | Administrative & Operations Virtual Assistant">
+  <meta name="description" content="Administrative & Operations Virtual Assistant providing inbox management, calendar coordination, file organization, data entry, CRM support, SOP documentation, and workflow coordination for growing businesses.">
+  <meta name="author" content="Nicka Jane D. Bacsa">
+  <meta name="keywords" content="Virtual Assistant, Administrative Support, Operations VA, Email Management, Calendar Management, File Organization, Data Entry, CRM Management, SOP Documentation, Workflow Coordination, Zapier, Make, Batangas Philippines">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://njb-eportfolio.netlify.app/">
+  <meta property="og:title" content="Nicka Jane Bacsa | Administrative & Operations Virtual Assistant">
+  <meta property="og:description" content="Administrative & Operations Virtual Assistant providing inbox management, calendar coordination, file organization, data entry, CRM support, SOP documentation, and workflow coordination for growing businesses.">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://njb-eportfolio.netlify.app/">
+  <meta property="twitter:title" content="Nicka Jane Bacsa | Administrative & Operations Virtual Assistant">
+  <meta property="twitter:description" content="Administrative & Operations Virtual Assistant providing inbox management, calendar coordination, file organization, data entry, CRM support, SOP documentation, and workflow coordination for growing businesses.">
+
+  <!-- Favicon — Navy + Teal -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23172033'/><text x='50' y='65' font-size='50' font-weight='bold' fill='%232F8F83' text-anchor='middle' font-family='sans-serif'>NJ</text></svg>">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS via CDN with Custom Config -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              bg:           '#0B0B0B',
+              card:         '#141414',
+              cardHover:    '#1C1C1C',
+              gold:         '#C8A96B',
+              goldBright:   '#B59658',
+              goldLight:    '#D7B77C',
+              goldGlow:     'rgba(200, 169, 107, 0.10)',
+              goldBorder:   'rgba(200, 169, 107, 0.30)',
+              border:       '#292929',
+              
+              // Mappings to alias all existing HTML classes to the Premium Black theme
+              navy:         '#F5F3EE',
+              warmWhite:    '#0B0B0B',
+              softBlue:     '#141414',
+              teal:         '#C8A96B',
+              tealBright:   '#B59658',
+              tealLight:    '#D7B77C',
+              tealGlow:     'rgba(200, 169, 107, 0.10)',
+              tealBorder:   'rgba(200, 169, 107, 0.30)',
+              slate:        '#A7A7A7',
+              slateLight:   '#8A8A8A',
+              black:        '#0B0B0B',
+              surface:      '#141414',
+              textMain:     '#F5F3EE',
+              textMuted:    '#A7A7A7',
+              textSub:      '#8A8A8A'
+            }
+          },
+          fontFamily: {
+            sans:    ['Plus Jakarta Sans', 'sans-serif'],
+            heading: ['Bebas Neue', 'sans-serif'],
+            mono:    ['Fira Code', 'monospace']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- EmailJS SDK for Realtime Form Delivery -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-brand-warmWhite text-brand-navy font-sans selection:bg-brand-teal selection:text-white relative min-h-screen overflow-x-hidden antialiased">
+
+  <!-- ============================================================
+       STICKY NAVIGATION
+  ============================================================ -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-40 transition-all duration-300 bg-white/95 backdrop-blur-md border-b border-brand-border shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+
+      <!-- Brand Logo -->
+      <a href="#home" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-teal to-brand-tealBright p-[2px] shadow-sm group-hover:shadow-brand-teal/30 transition-all overflow-hidden shrink-0">
+          <img src="./Profile.jpeg.png" alt="Nicka Jane Bacsa" class="w-full h-full object-cover object-top rounded-[10px] transform group-hover:scale-105 transition-transform duration-300">
+        </div>
+        <div class="flex flex-col">
+          <span class="font-heading text-2xl tracking-wider text-brand-navy group-hover:text-brand-teal transition-colors leading-none">NICKA JANE</span>
+          <span class="text-[10px] font-mono tracking-widest text-brand-teal uppercase">Admin &amp; Operations VA</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden lg:flex items-center gap-6">
+        <a href="#home"           class="nav-link text-xs font-semibold uppercase tracking-widest text-brand-slate hover:text-brand-navy transition-colors">Home</a>
+        <a href="#about"          class="nav-link text-xs font-semibold uppercase tracking-widest text-brand-slate hover:text-brand-navy transition-colors">About</a>
+        <a href="#skills"         class="nav-link text-xs font-semibold uppercase tracking-widest text-brand-slate hover:text-brand-navy transition-colors">Skills</a>
+        <a href="#services"       class="nav-link text-xs font-semibold uppercase tracking-widest text-brand-slate hover:text-brand-navy transition-colors">Services</a>
+        <a href="#tools"          class="nav-link text-xs font-semibold uppercase tracking-widest text-brand-slate hover:text-brand-navy transition-colors">Tools</a>
+        <a href="#my-work" class="nav-link text-xs font-semibold uppercase tracking-widest text-brand-teal font-bold flex items-center gap-1.5 bg-brand-teal/10 px-2.5 py-1 rounded-full border border-brand-tealBorder">
+          <i data-lucide="folder-check" class="w-3.5 h-3.5 text-brand-teal"></i> My Work
+        </a>
+        <a href="#certifications" class="nav-link text-xs font-semibold uppercase tracking-widest text-brand-slate hover:text-brand-navy transition-colors">Certs</a>
+      </nav>
+
+      <!-- CTA Button & Mobile Toggle -->
+      <div class="flex items-center gap-4">
+        <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-white bg-brand-teal hover:bg-brand-tealBright rounded-lg shadow-md transition-all">
+          <span>Work With Me</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+
+        <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-lg text-brand-slate hover:text-brand-navy hover:bg-brand-softBlue transition-colors focus:outline-none" aria-label="Toggle Navigation Menu">
+          <i data-lucide="menu" id="menu-icon" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-brand-border px-6 py-6 transition-all">
+      <div class="flex flex-col gap-4">
+        <a href="#home"           class="mobile-nav-link text-sm font-semibold uppercase tracking-wider text-brand-slate hover:text-brand-teal py-2 border-b border-brand-border/40">Home</a>
+        <a href="#about"          class="mobile-nav-link text-sm font-semibold uppercase tracking-wider text-brand-slate hover:text-brand-teal py-2 border-b border-brand-border/40">About</a>
+        <a href="#skills"         class="mobile-nav-link text-sm font-semibold uppercase tracking-wider text-brand-slate hover:text-brand-teal py-2 border-b border-brand-border/40">Skills</a>
+        <a href="#services"       class="mobile-nav-link text-sm font-semibold uppercase tracking-wider text-brand-slate hover:text-brand-teal py-2 border-b border-brand-border/40">Services</a>
+        <a href="#tools"          class="mobile-nav-link text-sm font-semibold uppercase tracking-wider text-brand-slate hover:text-brand-teal py-2 border-b border-brand-border/40">Tools</a>
+        <a href="#my-work" class="mobile-nav-link text-sm font-semibold uppercase tracking-wider text-brand-teal font-bold py-2 border-b border-brand-border/40 flex items-center justify-between">
+          <span>My Work</span>
+          <span class="text-xs bg-brand-teal/10 text-brand-teal px-2 py-0.5 rounded border border-brand-tealBorder">Portfolio</span>
+        </a>
+        <a href="#certifications" class="mobile-nav-link text-sm font-semibold uppercase tracking-wider text-brand-slate hover:text-brand-teal py-2 border-b border-brand-border/40">Certifications</a>
+        <a href="#education"      class="mobile-nav-link text-sm font-semibold uppercase tracking-wider text-brand-slate hover:text-brand-teal py-2 border-b border-brand-border/40">Education</a>
+        <a href="#experience"     class="mobile-nav-link text-sm font-semibold uppercase tracking-wider text-brand-slate hover:text-brand-teal py-2 border-b border-brand-border/40">Experience</a>
+        <a href="#highlights"     class="mobile-nav-link text-sm font-semibold uppercase tracking-wider text-brand-slate hover:text-brand-teal py-2 border-b border-brand-border/40">Why Me</a>
+        <a href="#contact"        class="mobile-nav-link text-sm font-bold uppercase tracking-wider text-white bg-brand-teal text-center py-3 rounded-lg shadow-md mt-2">
+          Work With Me
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section id="home" class="sec-warm-white relative pt-32 pb-16 lg:pt-40 lg:pb-24 overflow-hidden flex flex-col justify-center border-b border-brand-border/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+
+        <!-- Hero Text (Col 7) -->
+        <div class="lg:col-span-7 space-y-6 text-left">
+
+          <!-- Status Badge -->
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white border border-brand-border shadow-sm">
+            <span class="relative flex h-2 w-2">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+            </span>
+            <span class="text-[11px] font-mono font-semibold tracking-wider text-emerald-600 uppercase">
+              OPEN TO REMOTE VA &amp; AUTOMATION ROLES
+            </span>
+          </div>
+
+          <!-- Hero Headline -->
+          <h1 class="font-heading text-5xl sm:text-6xl lg:text-7xl leading-[1.0] tracking-tight text-brand-navy">
+            Virtual Assistance, <br>
+            <span class="text-brand-teal gold-line-reveal">
+              Elevated by AI &amp; Automation.
+            </span>
+          </h1>
+
+          <!-- Supporting Subtitle -->
+          <p class="text-base sm:text-lg text-brand-slate leading-relaxed max-w-xl font-light">
+            Administrative &amp; Operations Virtual Assistant providing inbox management, calendar coordination, file organization, data entry, CRM support, and workflow coordination for growing businesses.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="#contact" class="btn-gold-glow px-7 py-3.5 text-xs font-bold uppercase tracking-wider text-white bg-brand-teal hover:bg-brand-tealBright rounded-xl shadow-md transition-all flex items-center gap-2">
+              <span>Work With Me</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+
+            <a href="#my-work" class="btn-gold-glow px-7 py-3.5 text-xs font-bold uppercase tracking-wider text-white bg-brand-teal hover:bg-brand-tealBright rounded-xl shadow-md transition-all flex items-center gap-2">
+              <span>View My Work</span>
+              <i data-lucide="folder-check" class="w-4 h-4"></i>
+            </a>
+          </div>
+
+          <!-- Meta Line -->
+          <div class="pt-2 text-xs font-mono text-brand-slateLight flex items-center gap-3">
+            <span>Batangas, Philippines</span>
+            <span class="text-brand-border">•</span>
+            <a href="mailto:nickajanebacsa@gmail.com" class="hover:text-brand-teal transition-colors">nickajanebacsa@gmail.com</a>
+          </div>
+
+        </div>
+
+        <!-- Hero Profile Photo (Right Side - Premium Effects Frame & Ambient Gold Glow) -->
+        <div class="lg:col-span-5 flex justify-center lg:justify-end">
+          <div class="hero-portrait-wrapper w-full max-w-md lg:max-w-lg">
+            <div class="hero-portrait-glow"></div>
+            <div class="hero-portrait-frame">
+              <img src="./Profile.jpeg.png" alt="Nicka Jane Bacsa" class="hero-portrait-img">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TRUST / CREDIBILITY BAR
+  ============================================================ -->
+  <section class="sec-soft-blue border-b border-brand-border/60 py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+
+        <div class="p-3">
+          <div class="text-[11px] font-mono uppercase tracking-wider text-brand-teal mb-1 font-bold">Academic Degree</div>
+          <div class="text-sm font-bold text-brand-navy">B.S. INFO SYSTEMS</div>
+          <div class="text-[11px] text-brand-slate">University of Batangas</div>
+        </div>
+
+        <div class="p-3">
+          <div class="text-[11px] font-mono uppercase tracking-wider text-brand-teal mb-1 font-bold">Academic Distinction</div>
+          <div class="text-sm font-bold text-brand-navy">CUM LAUDE</div>
+          <div class="text-[11px] text-brand-slate">Dean's Lister 2022–2026</div>
+        </div>
+
+        <div class="p-3">
+          <div class="text-[11px] font-mono uppercase tracking-wider text-brand-teal mb-1 font-bold">Innovation Competition</div>
+          <div class="text-sm font-bold text-brand-navy">TOP <span class="stat-counter" data-target="15" data-suffix="">15</span> NATIONAL</div>
+          <div class="text-[11px] text-brand-slate">Startup Challenge 9</div>
+        </div>
+
+        <div class="p-3">
+          <div class="text-[11px] font-mono uppercase tracking-wider text-brand-teal mb-1 font-bold">Industry Credentials</div>
+          <div class="text-sm font-bold text-brand-navy">AWS • IBM • CISCO</div>
+          <div class="text-[11px] text-brand-slate"><span class="stat-counter" data-target="9" data-suffix="+">9+</span> Verified Badges</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ABOUT SECTION
+  ============================================================ -->
+  <section id="about" class="sec-warm-white py-20 relative overflow-hidden border-b border-brand-border/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+        <!-- Left: Title & Philosophy -->
+        <div class="lg:col-span-5 space-y-5">
+          <div class="inline-flex items-center gap-2 text-xs font-mono font-bold tracking-widest text-brand-teal uppercase">
+            <span class="w-6 h-[1px] bg-brand-teal"></span>
+            Professional Philosophy
+          </div>
+
+          <h2 class="font-heading text-4xl sm:text-5xl text-brand-navy tracking-tight leading-tight">
+            A Virtual Assistant With a <br>
+            <span class="text-brand-teal">Systems Mindset.</span>
+          </h2>
+
+          <p class="text-brand-slate leading-relaxed text-base font-light">
+            Beyond standard task execution, my background in Information Systems allows me to analyze end-to-end workflows — organizing data, writing SOPs, and building automated pipelines to save your business valuable time.
+          </p>
+
+          <div class="pt-2 font-mono text-xs text-brand-teal flex items-center gap-2 font-bold">
+            <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500"></i>
+            <span>Precision Execution + Systems Optimization</span>
+          </div>
+        </div>
+
+        <!-- Right: Pillars Grid -->
+        <div class="lg:col-span-7">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+
+            <div class="card-base p-6 rounded-2xl">
+              <div class="w-10 h-10 rounded-xl bg-brand-teal/10 border border-brand-tealBorder/30 flex items-center justify-center text-brand-teal mb-3">
+                <i data-lucide="check-square" class="w-5 h-5"></i>
+              </div>
+              <h3 class="text-base font-bold text-brand-navy mb-1.5">Organization &amp; Accuracy</h3>
+              <p class="text-xs text-brand-slate leading-relaxed">
+                Structured email management, zero-error calendar scheduling, clean file hierarchy, and precise data entry.
+              </p>
+            </div>
+
+            <div class="card-base p-6 rounded-2xl">
+              <div class="w-10 h-10 rounded-xl bg-brand-teal/10 border border-brand-tealBorder/30 flex items-center justify-center text-brand-teal mb-3">
+                <i data-lucide="network" class="w-5 h-5"></i>
+              </div>
+              <h3 class="text-base font-bold text-brand-navy mb-1.5">Systems &amp; Process SOPs</h3>
+              <p class="text-xs text-brand-slate leading-relaxed">
+                Documenting operational workflows, creating step-by-step SOPs, and establishing reproducible team processes.
+              </p>
+            </div>
+
+            <div class="card-base p-6 rounded-2xl">
+              <div class="w-10 h-10 rounded-xl bg-brand-teal/10 border border-brand-tealBorder/30 flex items-center justify-center text-brand-teal mb-3">
+                <i data-lucide="database" class="w-5 h-5"></i>
+              </div>
+              <h3 class="text-base font-bold text-brand-navy mb-1.5">Data &amp; Reporting</h3>
+              <p class="text-xs text-brand-slate leading-relaxed">
+                Spreadsheet architecture using Excel and Google Sheets with VLOOKUP, Pivot Tables, and dynamic summary reports.
+              </p>
+            </div>
+
+            <div class="card-base p-6 rounded-2xl">
+              <div class="w-10 h-10 rounded-xl bg-brand-teal/10 border border-brand-tealBorder/30 flex items-center justify-center text-brand-teal mb-3">
+                <i data-lucide="cpu" class="w-5 h-5"></i>
+              </div>
+              <h3 class="text-base font-bold text-brand-navy mb-1.5">AI-Powered Efficiency</h3>
+              <p class="text-xs text-brand-slate leading-relaxed">
+                Utilizing ChatGPT, Claude, Zapier, and Make to connect platforms and eliminate manual steps.
+              </p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SKILLS / CAPABILITIES SECTION
+  ============================================================ -->
+  <section id="skills" class="sec-soft-blue py-24 border-b border-brand-border/40 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Section Header -->
+      <div class="max-w-3xl mx-auto text-center mb-16 space-y-4">
+        <div class="inline-flex items-center gap-2 text-xs font-mono font-bold tracking-widest text-brand-teal uppercase">
+          <span class="w-6 h-[1px] bg-brand-teal"></span>
+          Capabilities &amp; Positioning
+          <span class="w-6 h-[1px] bg-brand-teal"></span>
+        </div>
+        <h2 class="font-heading text-4xl sm:text-6xl text-brand-navy tracking-tight">
+          Capabilities &amp; Technical Strengths
+        </h2>
+        <p class="text-brand-slate text-base font-light leading-relaxed max-w-2xl mx-auto">
+          Virtual Assistance positioned as primary specialization, supported by administrative precision, project coordination, and AI automation.
+        </p>
+      </div>
+
+      <!-- 4 Core Expertise Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+        <!-- Card 1: Primary Specialization -->
+        <div class="card-base p-8 rounded-2xl border border-brand-border hover:border-brand-teal/50 transition-all duration-300 hover:-translate-y-1 shadow-sm relative overflow-hidden group">
+          <div class="w-1.5 h-12 bg-brand-teal absolute left-0 top-8 rounded-r"></div>
+
+          <div class="flex items-start justify-between mb-6 pl-3">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-xl bg-brand-teal/10 border border-brand-tealBorder/40 flex items-center justify-center text-brand-teal">
+                <i data-lucide="user-check" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <span class="text-[10px] font-mono font-bold text-brand-teal uppercase tracking-widest">Primary Specialization</span>
+                <h3 class="text-2xl font-bold text-brand-navy tracking-tight">Virtual Assistance</h3>
+              </div>
+            </div>
+          </div>
+
+          <p class="text-xs sm:text-sm text-brand-slate leading-relaxed mb-6 pl-3">
+            Reliable day-to-day administrative and operational support that keeps tasks, information, and workflows organized.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-2 pl-3 font-mono text-xs">
+            <span class="px-3 py-1.5 rounded-lg bg-brand-softBlue border border-brand-border text-brand-navy">Email Management</span>
+            <span class="px-3 py-1.5 rounded-lg bg-brand-softBlue border border-brand-border text-brand-navy">Calendar Management</span>
+            <span class="px-3 py-1.5 rounded-lg bg-brand-softBlue border border-brand-border text-brand-navy">Scheduling</span>
+            <span class="px-3 py-1.5 rounded-lg bg-brand-softBlue border border-brand-border text-brand-navy">Task Coordination</span>
+          </div>
+        </div>
+
+        <!-- Card 2: Core Function -->
+        <div class="card-base p-8 rounded-2xl border border-brand-border hover:border-brand-teal/50 transition-all duration-300 hover:-translate-y-1 shadow-sm relative overflow-hidden group">
+          <div class="w-1.5 h-12 bg-brand-teal/60 absolute left-0 top-8 rounded-r"></div>
+
+          <div class="flex items-start justify-between mb-6 pl-3">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-xl bg-brand-teal/10 border border-brand-tealBorder/40 flex items-center justify-center text-brand-teal">
+                <i data-lucide="folder-check" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <span class="text-[10px] font-mono font-bold text-brand-teal uppercase tracking-widest">Core Function</span>
+                <h3 class="text-2xl font-bold text-brand-navy tracking-tight">Administrative Support</h3>
+              </div>
+            </div>
+          </div>
+
+          <p class="text-xs sm:text-sm text-brand-slate leading-relaxed mb-6 pl-3">
+            Keeping business operations organized through accurate data handling, documentation, file management, and research.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-2 pl-3 font-mono text-xs">
+            <span class="px-3 py-1.5 rounded-lg bg-brand-softBlue border border-brand-border text-brand-navy">Data Management</span>
+            <span class="px-3 py-1.5 rounded-lg bg-brand-softBlue border border-brand-border text-brand-navy">File Organization</span>
+            <span class="px-3 py-1.5 rounded-lg bg-brand-softBlue border border-brand-border text-brand-navy">Research</span>
+            <span class="px-3 py-1.5 rounded-lg bg-brand-softBlue border border-brand-border text-brand-navy">Documentation</span>
+          </div>
+        </div>
+
+        <!-- Card 3: Additional Capability -->
+        <div class="card-base p-8 rounded-2xl border border-brand-border hover:border-brand-teal/50 transition-all duration-300 hover:-translate-y-1 shadow-sm relative overflow-hidden group">
+          <div class="w-1.5 h-12 bg-brand-border absolute left-0 top-8 rounded-r"></div>
+
+          <div class="flex items-start justify-between mb-6 pl-3">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-xl bg-brand-teal/10 border border-brand-tealBorder/40 flex items-center justify-center text-brand-teal">
+                <i data-lucide="kanban" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <span class="text-[10px] font-mono font-bold text-brand-teal uppercase tracking-widest">Additional Capability</span>
+                <h3 class="text-2xl font-bold text-brand-navy tracking-tight">Project &amp; Task Coordination</h3>
+              </div>
+            </div>
+          </div>
+
+          <p class="text-xs sm:text-sm text-brand-slate leading-relaxed mb-6 pl-3">
+            Organizing tasks, deadlines, deliverables, and follow-ups to keep work moving efficiently.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-2 pl-3 font-mono text-xs">
+            <span class="px-3 py-1.5 rounded-lg bg-brand-softBlue border border-brand-border text-brand-navy">Task Tracking</span>
+            <span class="px-3 py-1.5 rounded-lg bg-brand-softBlue border border-brand-border text-brand-navy">Deadline Management</span>
+            <span class="px-3 py-1.5 rounded-lg bg-brand-softBlue border border-brand-border text-brand-navy">Follow-ups</span>
+            <span class="px-3 py-1.5 rounded-lg bg-brand-softBlue border border-brand-border text-brand-navy">Team Coordination</span>
+          </div>
+        </div>
+
+        <!-- Card 4: Technical Advantage -->
+        <div class="card-base p-8 rounded-2xl border border-brand-tealBorder/50 hover:border-brand-teal transition-all duration-300 hover:-translate-y-1 shadow-sm relative overflow-hidden group">
+          <div class="absolute top-0 right-0 bg-brand-teal text-white text-[9px] font-mono font-bold px-3 py-1 rounded-bl uppercase tracking-wider">
+            Competitive Advantage
+          </div>
+
+          <div class="flex items-start justify-between mb-6">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-xl bg-brand-teal text-white flex items-center justify-center font-bold shrink-0 shadow-sm">
+                <i data-lucide="zap" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <span class="text-[10px] font-mono font-bold text-brand-teal uppercase tracking-widest">Technical Advantage</span>
+                <h3 class="text-2xl font-bold text-brand-navy tracking-tight">AI Automation</h3>
+              </div>
+            </div>
+          </div>
+
+          <p class="text-xs sm:text-sm text-brand-slate leading-relaxed mb-6">
+            Using AI and automation tools to reduce repetitive work, connect platforms, and streamline everyday workflows.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-2 font-mono text-xs text-brand-teal font-medium">
+            <span class="px-3 py-1.5 rounded-lg bg-brand-softBlue border border-brand-tealBorder/40">Zapier</span>
+            <span class="px-3 py-1.5 rounded-lg bg-brand-softBlue border border-brand-tealBorder/40">Make</span>
+            <span class="px-3 py-1.5 rounded-lg bg-brand-softBlue border border-brand-tealBorder/40">ChatGPT</span>
+            <span class="px-3 py-1.5 rounded-lg bg-brand-softBlue border border-brand-tealBorder/40">AI Workflows</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SERVICES SECTION
+  ============================================================ -->
+  <section id="services" class="sec-warm-white py-20 border-b border-brand-border/40 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-14 space-y-3">
+        <div class="inline-flex items-center gap-2 text-xs font-mono font-bold tracking-widest text-brand-teal uppercase">
+          <span class="w-6 h-[1px] bg-brand-teal"></span>
+          Core Offerings
+          <span class="w-6 h-[1px] bg-brand-teal"></span>
+        </div>
+        <h2 class="font-heading text-4xl sm:text-5xl text-brand-navy tracking-tight">
+          Services Offered
+        </h2>
+        <p class="text-brand-slate text-base font-light">
+          Structured virtual assistance tailored for growing businesses, busy executives, and operations teams.
+        </p>
+      </div>
+
+      <!-- Services Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Service 1: Email & Calendar Management -->
+        <div class="card-base p-7 rounded-2xl flex flex-col justify-between hover:border-brand-teal/40 hover:-translate-y-1 transition-all duration-300">
+          <div>
+            <div class="w-10 h-10 rounded-xl bg-brand-teal/10 border border-brand-tealBorder/30 flex items-center justify-center text-brand-teal mb-5">
+              <i data-lucide="mail-check" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-lg font-bold text-brand-navy mb-2">Email &amp; Calendar Management</h3>
+            <p class="text-xs text-brand-slate mb-5 leading-relaxed">
+              Organizing inboxes, categorizing emails, managing priority correspondence, scheduling meetings, and coordinating calendars.
+            </p>
+            <ul class="space-y-2 font-mono text-xs text-brand-slate">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Inbox Organization &amp; Sorting</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Calendar &amp; Meeting Scheduling</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Follow-up Tracking &amp; Reminders</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Service 2: Data Entry & Spreadsheet Management -->
+        <div class="card-base p-7 rounded-2xl flex flex-col justify-between hover:border-brand-teal/40 hover:-translate-y-1 transition-all duration-300">
+          <div>
+            <div class="w-10 h-10 rounded-xl bg-brand-teal/10 border border-brand-tealBorder/30 flex items-center justify-center text-brand-teal mb-5">
+              <i data-lucide="bar-chart-3" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-lg font-bold text-brand-navy mb-2">Data Entry &amp; Spreadsheet Management</h3>
+            <p class="text-xs text-brand-slate mb-5 leading-relaxed">
+              Clean spreadsheet architecture and data validation ensuring accurate, well-organized business records and reporting.
+            </p>
+            <ul class="space-y-2 font-mono text-xs text-brand-slate">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Excel &amp; Google Sheets Architecture</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> VLOOKUP &amp; Pivot Table Dashboards</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Data Cleaning &amp; Validation</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Service 3: File & Document Organization -->
+        <div class="card-base p-7 rounded-2xl flex flex-col justify-between hover:border-brand-teal/40 hover:-translate-y-1 transition-all duration-300">
+          <div>
+            <div class="w-10 h-10 rounded-xl bg-brand-teal/10 border border-brand-tealBorder/30 flex items-center justify-center text-brand-teal mb-5">
+              <i data-lucide="folder-open" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-lg font-bold text-brand-navy mb-2">File &amp; Document Organization</h3>
+            <p class="text-xs text-brand-slate mb-5 leading-relaxed">
+              Structured cloud storage systems with clear folder hierarchies, naming conventions, and document management standards.
+            </p>
+            <ul class="space-y-2 font-mono text-xs text-brand-slate">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Google Drive Folder Structure</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> File Naming Conventions &amp; SOPs</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Document Organization &amp; Access</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Service 4: CRM & Client Records -->
+        <div class="card-base p-7 rounded-2xl flex flex-col justify-between hover:border-brand-teal/40 hover:-translate-y-1 transition-all duration-300">
+          <div>
+            <div class="w-10 h-10 rounded-xl bg-brand-teal/10 border border-brand-tealBorder/30 flex items-center justify-center text-brand-teal mb-5">
+              <i data-lucide="users" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-lg font-bold text-brand-navy mb-2">CRM &amp; Client Records</h3>
+            <p class="text-xs text-brand-slate mb-5 leading-relaxed">
+              Maintaining organized client records, contact management, pipeline tracking, and follow-up systems.
+            </p>
+            <ul class="space-y-2 font-mono text-xs text-brand-slate">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Contact &amp; Client Record Management</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Pipeline &amp; Status Tracking</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Follow-up &amp; Notes Organization</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Service 5: SOP Documentation -->
+        <div class="card-base p-7 rounded-2xl flex flex-col justify-between hover:border-brand-teal/40 hover:-translate-y-1 transition-all duration-300">
+          <div>
+            <div class="w-10 h-10 rounded-xl bg-brand-teal/10 border border-brand-tealBorder/30 flex items-center justify-center text-brand-teal mb-5">
+              <i data-lucide="file-text" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-lg font-bold text-brand-navy mb-2">SOP Documentation</h3>
+            <p class="text-xs text-brand-slate mb-5 leading-relaxed">
+              Writing clear, step-by-step Standard Operating Procedures to document business processes and ensure operational consistency.
+            </p>
+            <ul class="space-y-2 font-mono text-xs text-brand-slate">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Process Documentation Writing</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Step-by-Step Procedure Guides</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Workflow &amp; Process Standards</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Service 6: Workflow Automation (Specialty) -->
+        <div class="card-base p-7 rounded-2xl border border-brand-tealBorder/60 flex flex-col justify-between relative overflow-hidden hover:-translate-y-1 transition-all duration-300">
+          <div class="absolute top-0 right-0 bg-brand-teal text-white text-[9px] font-mono font-bold px-2.5 py-0.5 rounded-bl uppercase">
+            Specialty
+          </div>
+
+          <div>
+            <div class="w-10 h-10 rounded-xl bg-brand-teal text-white flex items-center justify-center mb-5 font-bold shadow-sm">
+              <i data-lucide="zap" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-lg font-bold text-brand-navy mb-2">Workflow Automation</h3>
+            <p class="text-xs text-brand-slate mb-5 leading-relaxed">
+              Connecting web apps using Zapier and Make to automate data transfers and routine tasks, freeing up your time.
+            </p>
+
+            <ul class="space-y-2 font-mono text-xs text-brand-teal font-medium">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Zapier Webhook Pipelines</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Auto Form-to-Sheet Sync</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Business Process Automation</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       TOOLS & PLATFORMS SECTION
+  ============================================================ -->
+  <section id="tools" class="sec-soft-blue py-24 border-b border-brand-border/40 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+        <div class="inline-flex items-center gap-2 text-xs font-mono font-bold tracking-widest text-brand-teal uppercase">
+          <span class="w-6 h-[1px] bg-brand-teal"></span>
+          Administrative Ecosystem
+          <span class="w-6 h-[1px] bg-brand-teal"></span>
+        </div>
+        <h2 class="font-heading text-4xl sm:text-6xl text-brand-navy tracking-tight">
+          Tools &amp; Platforms
+        </h2>
+        <p class="text-brand-slate text-base font-light max-w-2xl mx-auto">
+          The core administrative, documentation, spreadsheet, CRM, and task management tools I use to support executive operations.
+        </p>
+      </div>
+
+      <!-- Marquee Tracks for Visual Elegance -->
+      <div class="space-y-6 mb-16">
+
+        <!-- Track 1 — Leftward (Google Workspace & Microsoft Office) -->
+        <div class="free-marquee-wrap">
+          <div class="free-marquee-track-left">
+            <div class="free-tool-item"><img src="./gmail.png" alt="Gmail" class="tool-logo"><span>Gmail</span></div>
+            <div class="free-tool-item"><img src="./Tools/GOOGLE%20Calendar.svg" alt="Google Calendar" class="tool-logo"><span>Google Calendar</span></div>
+            <div class="free-tool-item"><img src="./Tools/google-drive-logo.webp" alt="Google Drive" class="tool-logo"><span>Google Drive</span></div>
+            <div class="free-tool-item"><img src="./Tools/Google_Apps_for_Work_icon.webp" alt="Google Docs &amp; Sheets" class="tool-logo"><span>Google Workspace</span></div>
+            <div class="free-tool-item"><img src="./Tools/Microsoft_Office_Excel_(2025%E2%80%93present).svg.webp" alt="Microsoft Excel" class="tool-logo"><span>Microsoft Excel</span></div>
+            <div class="free-tool-item"><img src="./Tools/MICROSOFT%20365.jfif" alt="Microsoft Word" class="tool-logo"><span>Microsoft Word</span></div>
+            <div class="free-tool-item"><img src="./Tools/Microsoft_Office_PowerPoint_(2025%E2%80%93present).svg.webp" alt="PowerPoint" class="tool-logo"><span>PowerPoint</span></div>
+            <!-- Duplicates -->
+            <div class="free-tool-item"><img src="./gmail.png" alt="Gmail" class="tool-logo"><span>Gmail</span></div>
+            <div class="free-tool-item"><img src="./Tools/GOOGLE%20Calendar.svg" alt="Google Calendar" class="tool-logo"><span>Google Calendar</span></div>
+            <div class="free-tool-item"><img src="./Tools/google-drive-logo.webp" alt="Google Drive" class="tool-logo"><span>Google Drive</span></div>
+            <div class="free-tool-item"><img src="./Tools/Google_Apps_for_Work_icon.webp" alt="Google Docs &amp; Sheets" class="tool-logo"><span>Google Workspace</span></div>
+            <div class="free-tool-item"><img src="./Tools/Microsoft_Office_Excel_(2025%E2%80%93present).svg.webp" alt="Microsoft Excel" class="tool-logo"><span>Microsoft Excel</span></div>
+            <div class="free-tool-item"><img src="./Tools/MICROSOFT%20365.jfif" alt="Microsoft Word" class="tool-logo"><span>Microsoft Word</span></div>
+            <div class="free-tool-item"><img src="./Tools/Microsoft_Office_PowerPoint_(2025%E2%80%93present).svg.webp" alt="PowerPoint" class="tool-logo"><span>PowerPoint</span></div>
+          </div>
+        </div>
+
+        <!-- Track 2 — Rightward (Client & Task Management, CRM, Canva) -->
+        <div class="free-marquee-wrap">
+          <div class="free-marquee-track-right">
+            <div class="free-tool-item"><img src="./Tools/airtabloe.png" alt="Airtable" class="tool-logo"><span>Airtable</span></div>
+            <div class="free-tool-item"><img src="./Tools/trello.png" alt="Trello" class="tool-logo"><span>Trello</span></div>
+            <div class="free-tool-item"><img src="./Tools/monday.com%20logi.png" alt="Monday.com" class="tool-logo"><span>Monday.com</span></div>
+            <div class="free-tool-item"><img src="./Tools/zoho%20crm.webp" alt="Zoho CRM" class="tool-logo"><span>Zoho CRM</span></div>
+            <div class="free-tool-item"><img src="./Tools/Notion_app_logo.png" alt="Notion" class="tool-logo"><span>Notion</span></div>
+            <div class="free-tool-item"><img src="./Tools/canva.webp" alt="Canva" class="tool-logo"><span>Canva</span></div>
+            <!-- Duplicates -->
+            <div class="free-tool-item"><img src="./Tools/airtabloe.png" alt="Airtable" class="tool-logo"><span>Airtable</span></div>
+            <div class="free-tool-item"><img src="./Tools/trello.png" alt="Trello" class="tool-logo"><span>Trello</span></div>
+            <div class="free-tool-item"><img src="./Tools/monday.com%20logi.png" alt="Monday.com" class="tool-logo"><span>Monday.com</span></div>
+            <div class="free-tool-item"><img src="./Tools/zoho%20crm.webp" alt="Zoho CRM" class="tool-logo"><span>Zoho CRM</span></div>
+            <div class="free-tool-item"><img src="./Tools/Notion_app_logo.png" alt="Notion" class="tool-logo"><span>Notion</span></div>
+            <div class="free-tool-item"><img src="./Tools/canva.webp" alt="Canva" class="tool-logo"><span>Canva</span></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Categorized Tool Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Google Workspace -->
+        <div class="card-base p-6 rounded-2xl space-y-4">
+          <div class="flex items-center justify-between border-b border-brand-border pb-3">
+            <span class="text-xs font-mono font-bold uppercase tracking-wider text-brand-teal flex items-center gap-2">
+              <i data-lucide="mail" class="w-4 h-4"></i> Google Workspace
+            </span>
+          </div>
+          <ul class="space-y-2.5 font-mono text-xs text-brand-slate">
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Gmail (Inbox Organization &amp; Triage)</li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Google Calendar (Scheduling &amp; Agendas)</li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Google Drive (Cloud File Organization)</li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Google Docs (Documentation &amp; SOPs)</li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Google Sheets (Spreadsheets &amp; Trackers)</li>
+          </ul>
+        </div>
+
+        <!-- Microsoft Office -->
+        <div class="card-base p-6 rounded-2xl space-y-4">
+          <div class="flex items-center justify-between border-b border-brand-border pb-3">
+            <span class="text-xs font-mono font-bold uppercase tracking-wider text-brand-teal flex items-center gap-2">
+              <i data-lucide="file-spreadsheet" class="w-4 h-4"></i> Microsoft Office
+            </span>
+          </div>
+          <ul class="space-y-2.5 font-mono text-xs text-brand-slate">
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Microsoft Excel (Trackers &amp; Dashboards)</li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Microsoft Word (Reports &amp; Documentation)</li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Microsoft PowerPoint (Presentations)</li>
+          </ul>
+        </div>
+
+        <!-- Client & Task Management -->
+        <div class="card-base p-6 rounded-2xl space-y-4">
+          <div class="flex items-center justify-between border-b border-brand-border pb-3">
+            <span class="text-xs font-mono font-bold uppercase tracking-wider text-brand-teal flex items-center gap-2">
+              <i data-lucide="kanban" class="w-4 h-4"></i> Client &amp; Task Management
+            </span>
+          </div>
+          <ul class="space-y-2.5 font-mono text-xs text-brand-slate">
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Airtable (Database Trackers)</li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Trello (Task &amp; Project Boards)</li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Monday.com (Deadline Monitoring)</li>
+          </ul>
+        </div>
+
+        <!-- CRM & Business Operations -->
+        <div class="card-base p-6 rounded-2xl space-y-4">
+          <div class="flex items-center justify-between border-b border-brand-border pb-3">
+            <span class="text-xs font-mono font-bold uppercase tracking-wider text-brand-teal flex items-center gap-2">
+              <i data-lucide="users" class="w-4 h-4"></i> CRM &amp; Business Operations
+            </span>
+          </div>
+          <ul class="space-y-2.5 font-mono text-xs text-brand-slate">
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> CRM Platforms (Zoho CRM &amp; Contact Databases)</li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Client Tracking Systems &amp; Records</li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Task Management Systems &amp; Follow-ups</li>
+          </ul>
+        </div>
+
+        <!-- Design / Content Support -->
+        <div class="card-base p-6 rounded-2xl space-y-4 lg:col-span-2">
+          <div class="flex items-center justify-between border-b border-brand-border pb-3">
+            <span class="text-xs font-mono font-bold uppercase tracking-wider text-brand-teal flex items-center gap-2">
+              <i data-lucide="palette" class="w-4 h-4"></i> Design &amp; Content Support
+            </span>
+          </div>
+          <ul class="space-y-2.5 font-mono text-xs text-brand-slate">
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-teal shrink-0"></i> Canva (Document Formatting, Presentation Graphics &amp; Social Assets)</li>
+          </ul>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CLIENT WORK — AI CASE STUDIES (Navy dark)
+  ============================================================ -->
+  <section id="client-work" class="sec-navy py-24 border-b border-white/10 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-6">
+        <div class="inline-flex items-center gap-2 text-xs font-mono font-bold tracking-widest text-brand-teal uppercase">
+          <i data-lucide="zap" class="w-4 h-4"></i> AI &amp; Workflow Engineering
+        </div>
+
+        <h2 class="font-heading text-4xl sm:text-6xl text-white tracking-tight">
+          AI Workflow Optimization
+        </h2>
+
+        <div class="p-6 sm:p-8 rounded-3xl border border-brand-tealBorder/30 shadow-2xl space-y-3" style="background:rgba(14,22,38,0.7);">
+          <blockquote class="text-xl sm:text-2xl font-heading text-brand-teal italic">
+            "I Don't Just Do the Work. I Look for What Can Be Automated."
+          </blockquote>
+          <p class="text-brand-textMuted text-sm sm:text-base leading-relaxed font-light max-w-2xl mx-auto">
+            Repetitive tasks consume valuable time. I use AI and workflow automation tools to connect apps, reduce manual steps, organize information, and create more efficient processes.
+          </p>
+        </div>
+      </div>
+
+      <!-- Privacy Notice -->
+      <div class="mb-12 p-4 rounded-xl border border-white/10 flex items-center justify-center gap-3 text-center" style="background:rgba(14,22,38,0.6);">
+        <i data-lucide="lock" class="w-4 h-4 text-brand-teal shrink-0"></i>
+        <p class="text-xs font-mono text-brand-textMuted">
+          <strong class="text-brand-teal">Portfolio Note:</strong> These case studies demonstrate real workflows designed and documented as portfolio projects. Sensitive information has been anonymized.
+        </p>
+      </div>
+
+      <!-- Case Studies -->
+      <div class="space-y-12">
+
+        <!-- Case Study 1 -->
+        <div class="rounded-3xl p-8 lg:p-10 space-y-8 border border-white/10" style="background:rgba(14,22,38,0.7);">
+          <div class="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-6">
+            <div>
+              <span class="text-xs font-mono text-brand-teal font-bold uppercase tracking-wider">Case Study 01</span>
+              <h3 class="text-2xl font-bold text-white mt-1">Client Lead Intake &amp; Notification Automation</h3>
+              <p class="text-xs text-brand-textSub font-mono mt-1">Demonstration System — Business Automation</p>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1 rounded-full border border-white/10 text-brand-teal font-mono text-xs font-bold" style="background:rgba(14,22,38,0.8);">Zapier</span>
+              <span class="px-3 py-1 rounded-full border border-white/10 text-brand-teal font-mono text-xs font-bold" style="background:rgba(14,22,38,0.8);">Google Sheets</span>
+              <span class="px-3 py-1 rounded-full border border-white/10 text-brand-teal font-mono text-xs font-bold" style="background:rgba(14,22,38,0.8);">ChatGPT</span>
+              <span class="px-3 py-1 rounded-full border border-white/10 text-brand-teal font-mono text-xs font-bold" style="background:rgba(14,22,38,0.8);">Gmail</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="space-y-3">
+              <h4 class="text-xs font-mono font-bold uppercase text-red-400 tracking-wider flex items-center gap-2">
+                <i data-lucide="alert-circle" class="w-4 h-4"></i> The Challenge
+              </h4>
+              <p class="text-sm text-brand-textMuted leading-relaxed">
+                Manually copying incoming lead submission data from contact forms into spreadsheets and manually typing individual notification emails to the sales team, leading to response delays.
+              </p>
+            </div>
+            <div class="space-y-3">
+              <h4 class="text-xs font-mono font-bold uppercase text-emerald-400 tracking-wider flex items-center gap-2">
+                <i data-lucide="check-circle-2" class="w-4 h-4"></i> The Solution
+              </h4>
+              <p class="text-sm text-brand-textMuted leading-relaxed">
+                Designed an automated Zapier pipeline that captures web form submissions, routes customer requests to ChatGPT to generate a concise summary, appends an organized record into Google Sheets, and sends instant email alerts to responsible team members.
+              </p>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-xl border border-white/10" style="background:rgba(14,22,38,0.8);">
+            <div class="text-[10px] font-mono uppercase text-brand-teal font-bold mb-2">Automated Workflow Path</div>
+            <div class="font-mono text-xs text-white flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-1 rounded text-brand-textMuted" style="background:rgba(14,22,38,0.9);">Web Form Submission</span>
+              <span class="text-brand-teal">→</span>
+              <span class="px-2.5 py-1 rounded text-brand-textMuted" style="background:rgba(14,22,38,0.9);">Zapier Validation</span>
+              <span class="text-brand-teal">→</span>
+              <span class="px-2.5 py-1 rounded text-brand-teal" style="background:rgba(14,22,38,0.9);">ChatGPT Lead Summary</span>
+              <span class="text-brand-teal">→</span>
+              <span class="px-2.5 py-1 rounded text-brand-textMuted" style="background:rgba(14,22,38,0.9);">Google Sheet Row Insert</span>
+              <span class="text-brand-teal">→</span>
+              <span class="px-2.5 py-1 bg-emerald-500/20 text-emerald-400 rounded">Gmail Notification</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2 border-t border-white/10 text-xs">
+            <div>
+              <strong class="text-white block font-mono uppercase mb-1">My Role:</strong>
+              <p class="text-brand-textMuted">Workflow architecture planning, Zapier trigger setup, ChatGPT prompt design, data mapping, multi-device testing, and SOP documentation.</p>
+            </div>
+            <div>
+              <strong class="text-white block font-mono uppercase mb-1">Outcome / Result:</strong>
+              <p class="text-brand-teal font-bold font-mono">"Workflow successfully automated and documented. Eliminated repetitive manual data transfer between platforms."</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Case Study 2 -->
+        <div class="rounded-3xl p-8 lg:p-10 space-y-8 border border-white/10" style="background:rgba(14,22,38,0.7);">
+          <div class="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-6">
+            <div>
+              <span class="text-xs font-mono text-brand-teal font-bold uppercase tracking-wider">Case Study 02</span>
+              <h3 class="text-2xl font-bold text-white mt-1">Automated Task Generation &amp; Status Sync</h3>
+              <p class="text-xs text-brand-textSub font-mono mt-1">Demonstration System — Agency Operations</p>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1 rounded-full border border-white/10 text-brand-teal font-mono text-xs font-bold" style="background:rgba(14,22,38,0.8);">Make</span>
+              <span class="px-3 py-1 rounded-full border border-white/10 text-brand-teal font-mono text-xs font-bold" style="background:rgba(14,22,38,0.8);">ClickUp</span>
+              <span class="px-3 py-1 rounded-full border border-white/10 text-brand-teal font-mono text-xs font-bold" style="background:rgba(14,22,38,0.8);">Gmail</span>
+              <span class="px-3 py-1 rounded-full border border-white/10 text-brand-teal font-mono text-xs font-bold" style="background:rgba(14,22,38,0.8);">Slack</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="space-y-3">
+              <h4 class="text-xs font-mono font-bold uppercase text-red-400 tracking-wider flex items-center gap-2">
+                <i data-lucide="alert-circle" class="w-4 h-4"></i> The Challenge
+              </h4>
+              <p class="text-sm text-brand-textMuted leading-relaxed">
+                Project managers spent hours manually converting client email requests into ClickUp task cards, setting tags, and notifying designers in Slack.
+              </p>
+            </div>
+            <div class="space-y-3">
+              <h4 class="text-xs font-mono font-bold uppercase text-emerald-400 tracking-wider flex items-center gap-2">
+                <i data-lucide="check-circle-2" class="w-4 h-4"></i> The Solution
+              </h4>
+              <p class="text-sm text-brand-textMuted leading-relaxed">
+                Created a Make (Integromat) scenario that monitors incoming request emails, extracts request details, automatically instantiates structured ClickUp task cards with appropriate tags, and pings the team channel.
+              </p>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-xl border border-white/10" style="background:rgba(14,22,38,0.8);">
+            <div class="text-[10px] font-mono uppercase text-brand-teal font-bold mb-2">Automated Workflow Path</div>
+            <div class="font-mono text-xs text-white flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-1 rounded text-brand-textMuted" style="background:rgba(14,22,38,0.9);">Incoming Request Email</span>
+              <span class="text-brand-teal">→</span>
+              <span class="px-2.5 py-1 rounded text-brand-teal" style="background:rgba(14,22,38,0.9);">Make Router Filter</span>
+              <span class="text-brand-teal">→</span>
+              <span class="px-2.5 py-1 rounded text-brand-textMuted" style="background:rgba(14,22,38,0.9);">ClickUp Card Created</span>
+              <span class="text-brand-teal">→</span>
+              <span class="px-2.5 py-1 bg-emerald-500/20 text-emerald-400 rounded">Slack Team Log</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2 border-t border-white/10 text-xs">
+            <div>
+              <strong class="text-white block font-mono uppercase mb-1">My Role:</strong>
+              <p class="text-brand-textMuted">Make scenario construction, email filter logic configuration, ClickUp custom field mapping, and troubleshooting.</p>
+            </div>
+            <div>
+              <strong class="text-white block font-mono uppercase mb-1">Outcome / Result:</strong>
+              <p class="text-brand-teal font-bold font-mono">"Automated the transfer of information between platforms. Created a centralized, error-free workflow."</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       MY WORK — 8 PROJECT CARDS
+  ============================================================ -->
+  <section id="my-work" class="sec-warm-white py-24 border-b border-brand-border/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+        <div class="inline-flex items-center gap-2 text-xs font-mono font-bold tracking-widest text-brand-teal uppercase">
+          <i data-lucide="folder-check" class="w-4 h-4"></i> Portfolio Showcase
+        </div>
+        <h2 class="font-heading text-4xl sm:text-6xl text-brand-navy tracking-tight">
+          My Work
+        </h2>
+        <p class="text-brand-slate text-base font-light max-w-2xl mx-auto">
+          Systems and workflows designed to keep business operations organized and on track.
+        </p>
+      </div>
+
+      <!-- Featured Projects Banner (existing showcase image) -->
+      <div class="mb-16 card-base p-6 lg:p-8 rounded-3xl border border-brand-tealBorder/30 shadow-lg hover:shadow-xl transition-all group">
+        <div class="space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-4 border-b border-brand-border pb-5">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-xl bg-brand-teal/10 border border-brand-tealBorder/40 flex items-center justify-center text-brand-teal shrink-0">
+                <i data-lucide="layout-grid" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <span class="text-xs font-mono text-brand-teal font-bold uppercase tracking-wider">PORTFOLIO WORK PREVIEW</span>
+                <h3 class="text-xl font-bold text-brand-navy tracking-tight">Featured Work &amp; System Implementations</h3>
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <button id="open-upload-modal-btn" class="px-3.5 py-1.5 rounded-full bg-brand-teal text-white hover:bg-brand-tealBright font-mono text-xs font-bold transition-all shadow-sm flex items-center gap-1.5">
+                <i data-lucide="upload-cloud" class="w-3.5 h-3.5"></i>
+                <span>Upload Work Sample</span>
+              </button>
+              <span class="px-3 py-1 rounded-full bg-brand-teal/10 border border-brand-tealBorder/40 text-brand-teal font-mono text-xs font-bold">Admin VA</span>
+              <span class="px-3 py-1 rounded-full bg-brand-softBlue border border-brand-border text-brand-navy font-mono text-xs">Data &amp; SOPs</span>
+              <span class="px-3 py-1 rounded-full bg-brand-softBlue border border-brand-border text-brand-navy font-mono text-xs">Operations</span>
+            </div>
+          </div>
+
+          <!-- Showcase image -->
+          <div class="relative rounded-2xl overflow-hidden bg-brand-softBlue border border-brand-border group-hover:border-brand-tealBorder/40 transition-all shadow-inner">
+            <img src="./featured-projects-showcase.png" alt="Featured Projects Showcase — Portfolio Work by Nicka Jane Bacsa" class="w-full h-auto object-cover transform group-hover:scale-[1.01] transition-transform duration-500 rounded-2xl">
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-4 pt-2 text-xs font-mono text-brand-slate">
+            <div class="flex items-center gap-2">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-teal"></i>
+              <span>Administrative workflows, inbox management systems, data structures, scheduling coordination, and process documentation.</span>
+            </div>
+            <a href="#contact" class="inline-flex items-center gap-2 text-brand-teal hover:text-brand-tealBright font-bold transition-colors">
+              <span>Discuss Similar Projects</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8 Work Sample Directory Cards (Text-Based Professional Project Directory) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Card: Calendar & Scheduling -->
+        <div class="project-card project-modal-btn group cursor-pointer p-7 rounded-2xl bg-[#141414] border border-[#292929] hover:border-brand-teal/50 hover:bg-[#1C1C1C] transition-all duration-300 flex flex-col justify-between shadow-lg" data-project="01">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-5">
+              <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-brand-teal px-3 py-1 bg-brand-teal/10 rounded-full border border-brand-tealBorder/30">
+                Administrative Support
+              </span>
+              <span class="text-[11px] font-mono text-brand-slate flex items-center gap-1 group-hover:text-brand-teal transition-colors">
+                Folder Sample <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </span>
+            </div>
+
+            <h3 class="text-xl font-bold text-white mb-3 group-hover:text-brand-teal transition-colors tracking-tight">
+              Calendar &amp; Scheduling
+            </h3>
+            <p class="text-xs text-[#A7A7A7] leading-relaxed mb-6">
+              Structured Google Calendar organization, timezone coordination, buffer management, agenda preparation, and appointment scheduling setups.
+            </p>
+          </div>
+
+          <div>
+            <div class="flex items-center gap-2 mb-6 pt-4 border-t border-[#292929]">
+              <span class="text-[11px] font-mono text-brand-slate mr-1">Tools:</span>
+              <div class="flex items-center gap-2">
+                <img src="./Tools/GOOGLE%20Calendar.svg" alt="Google Calendar" class="w-6 h-6 object-contain" title="Google Calendar">
+                <img src="./Tools/Google_Apps_for_Work_icon.webp" alt="Google Workspace" class="w-6 h-6 object-contain" title="Google Workspace">
+              </div>
+            </div>
+
+            <button class="w-full py-3 text-xs font-bold uppercase tracking-wider text-white bg-brand-teal group-hover:bg-brand-tealBright rounded-xl transition-all flex items-center justify-center gap-2 shadow-sm pointer-events-none" data-project="01">
+              <span>View Work Sample</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Card: Email Management -->
+        <div class="project-card project-modal-btn group cursor-pointer p-7 rounded-2xl bg-[#141414] border border-[#292929] hover:border-brand-teal/50 hover:bg-[#1C1C1C] transition-all duration-300 flex flex-col justify-between shadow-lg" data-project="02">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-5">
+              <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-brand-teal px-3 py-1 bg-brand-teal/10 rounded-full border border-brand-tealBorder/30">
+                Inbox Operations
+              </span>
+              <span class="text-[11px] font-mono text-brand-slate flex items-center gap-1 group-hover:text-brand-teal transition-colors">
+                Folder Sample <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </span>
+            </div>
+
+            <h3 class="text-xl font-bold text-white mb-3 group-hover:text-brand-teal transition-colors tracking-tight">
+              Email Management
+            </h3>
+            <p class="text-xs text-[#A7A7A7] leading-relaxed mb-6">
+              Executive Gmail inbox organization, priority labeling system, zero-inbox triage, routine draft responses, and follow-up log tracking.
+            </p>
+          </div>
+
+          <div>
+            <div class="flex items-center gap-2 mb-6 pt-4 border-t border-[#292929]">
+              <span class="text-[11px] font-mono text-brand-slate mr-1">Tools:</span>
+              <div class="flex items-center gap-2">
+                <img src="./gmail.png" alt="Gmail" class="w-6 h-6 object-contain" title="Gmail">
+                <img src="./Tools/Google_Apps_for_Work_icon.webp" alt="Google Workspace" class="w-6 h-6 object-contain" title="Google Workspace">
+              </div>
+            </div>
+
+            <button class="w-full py-3 text-xs font-bold uppercase tracking-wider text-white bg-brand-teal group-hover:bg-brand-tealBright rounded-xl transition-all flex items-center justify-center gap-2 shadow-sm pointer-events-none" data-project="02">
+              <span>View Work Sample</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Card: File & Document Management -->
+        <div class="project-card project-modal-btn group cursor-pointer p-7 rounded-2xl bg-[#141414] border border-[#292929] hover:border-brand-teal/50 hover:bg-[#1C1C1C] transition-all duration-300 flex flex-col justify-between shadow-lg" data-project="03">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-5">
+              <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-brand-teal px-3 py-1 bg-brand-teal/10 rounded-full border border-brand-tealBorder/30">
+                File Organization
+              </span>
+              <span class="text-[11px] font-mono text-brand-slate flex items-center gap-1 group-hover:text-brand-teal transition-colors">
+                Folder Sample <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </span>
+            </div>
+
+            <h3 class="text-xl font-bold text-white mb-3 group-hover:text-brand-teal transition-colors tracking-tight">
+              File &amp; Document Management
+            </h3>
+            <p class="text-xs text-[#A7A7A7] leading-relaxed mb-6">
+              Structured Google Drive folder architecture, naming conventions, access permissions, and document organization for fast, reliable file retrieval.
+            </p>
+          </div>
+
+          <div>
+            <div class="flex items-center gap-2 mb-6 pt-4 border-t border-[#292929]">
+              <span class="text-[11px] font-mono text-brand-slate mr-1">Tools:</span>
+              <div class="flex items-center gap-2">
+                <img src="./Tools/google-drive-logo.webp" alt="Google Drive" class="w-6 h-6 object-contain" title="Google Drive">
+                <img src="./Tools/Google_Apps_for_Work_icon.webp" alt="Google Workspace" class="w-6 h-6 object-contain" title="Google Workspace">
+              </div>
+            </div>
+
+            <button class="w-full py-3 text-xs font-bold uppercase tracking-wider text-white bg-brand-teal group-hover:bg-brand-tealBright rounded-xl transition-all flex items-center justify-center gap-2 shadow-sm pointer-events-none" data-project="03">
+              <span>View Work Sample</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Card: Client & Follow-Up Management -->
+        <div class="project-card project-modal-btn group cursor-pointer p-7 rounded-2xl bg-[#141414] border border-[#292929] hover:border-brand-teal/50 hover:bg-[#1C1C1C] transition-all duration-300 flex flex-col justify-between shadow-lg" data-project="04">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-5">
+              <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-brand-teal px-3 py-1 bg-brand-teal/10 rounded-full border border-brand-tealBorder/30">
+                Client Support
+              </span>
+              <span class="text-[11px] font-mono text-brand-slate flex items-center gap-1 group-hover:text-brand-teal transition-colors">
+                Folder Sample <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </span>
+            </div>
+
+            <h3 class="text-xl font-bold text-white mb-3 group-hover:text-brand-teal transition-colors tracking-tight">
+              Client &amp; Follow-Up Management
+            </h3>
+            <p class="text-xs text-[#A7A7A7] leading-relaxed mb-6">
+              Client outreach tracking, task management dashboards, and structured follow-up routines to ensure every client communication is actioned promptly.
+            </p>
+          </div>
+
+          <div>
+            <div class="flex items-center gap-2 mb-6 pt-4 border-t border-[#292929]">
+              <span class="text-[11px] font-mono text-brand-slate mr-1">Tools:</span>
+              <div class="flex items-center gap-2">
+                <img src="./Tools/Microsoft_Office_Excel_(2025%E2%80%93present).svg.webp" alt="Microsoft Excel" class="w-6 h-6 object-contain" title="Microsoft Excel">
+                <img src="./Tools/Google_Apps_for_Work_icon.webp" alt="Google Workspace" class="w-6 h-6 object-contain" title="Google Workspace">
+              </div>
+            </div>
+
+            <button class="w-full py-3 text-xs font-bold uppercase tracking-wider text-white bg-brand-teal group-hover:bg-brand-tealBright rounded-xl transition-all flex items-center justify-center gap-2 shadow-sm pointer-events-none" data-project="04">
+              <span>View Work Sample</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Card: CRM — Client & Order Management -->
+        <div class="project-card project-modal-btn group cursor-pointer p-7 rounded-2xl bg-[#141414] border border-[#292929] hover:border-brand-teal/50 hover:bg-[#1C1C1C] transition-all duration-300 flex flex-col justify-between shadow-lg" data-project="05">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-5">
+              <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-brand-teal px-3 py-1 bg-brand-teal/10 rounded-full border border-brand-tealBorder/30">
+                CRM Operations
+              </span>
+              <span class="text-[11px] font-mono text-brand-slate flex items-center gap-1 group-hover:text-brand-teal transition-colors">
+                Folder Sample <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </span>
+            </div>
+
+            <h3 class="text-xl font-bold text-white mb-3 group-hover:text-brand-teal transition-colors tracking-tight">
+              CRM — Client &amp; Order Management
+            </h3>
+            <p class="text-xs text-[#A7A7A7] leading-relaxed mb-6">
+              CRM record organization, executive client dashboards, order tracking spreadsheets, and customer relationship maintenance.
+            </p>
+          </div>
+
+          <div>
+            <div class="flex items-center gap-2 mb-6 pt-4 border-t border-[#292929]">
+              <span class="text-[11px] font-mono text-brand-slate mr-1">Tools:</span>
+              <div class="flex items-center gap-2">
+                <img src="./Tools/zoho%20crm.webp" alt="Zoho CRM" class="w-6 h-6 object-contain" title="Zoho CRM">
+                <img src="./Tools/Microsoft_Office_Excel_(2025%E2%80%93present).svg.webp" alt="Microsoft Excel" class="w-6 h-6 object-contain" title="Microsoft Excel">
+              </div>
+            </div>
+
+            <button class="w-full py-3 text-xs font-bold uppercase tracking-wider text-white bg-brand-teal group-hover:bg-brand-tealBright rounded-xl transition-all flex items-center justify-center gap-2 shadow-sm pointer-events-none" data-project="05">
+              <span>View Work Sample</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Card: SOP & Process Documentation -->
+        <div class="project-card project-modal-btn group cursor-pointer p-7 rounded-2xl bg-[#141414] border border-[#292929] hover:border-brand-teal/50 hover:bg-[#1C1C1C] transition-all duration-300 flex flex-col justify-between shadow-lg" data-project="07">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-5">
+              <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-brand-teal px-3 py-1 bg-brand-teal/10 rounded-full border border-brand-tealBorder/30">
+                Process Documentation
+              </span>
+              <span class="text-[11px] font-mono text-brand-slate flex items-center gap-1 group-hover:text-brand-teal transition-colors">
+                Folder Sample <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </span>
+            </div>
+
+            <h3 class="text-xl font-bold text-white mb-3 group-hover:text-brand-teal transition-colors tracking-tight">
+              SOP &amp; Process Documentation
+            </h3>
+            <p class="text-xs text-[#A7A7A7] leading-relaxed mb-6">
+              Building clear, repeatable standard operating procedures for client onboarding, administrative tasks, and operational workflows.
+            </p>
+          </div>
+
+          <div>
+            <div class="flex items-center gap-2 mb-6 pt-4 border-t border-[#292929]">
+              <span class="text-[11px] font-mono text-brand-slate mr-1">Tools:</span>
+              <div class="flex items-center gap-2">
+                <img src="./Tools/Microsoft_Office_Excel_(2025%E2%80%93present).svg.webp" alt="Microsoft Excel" class="w-6 h-6 object-contain" title="Microsoft Excel">
+                <img src="./Tools/Google_Apps_for_Work_icon.webp" alt="Google Docs" class="w-6 h-6 object-contain" title="Google Docs">
+              </div>
+            </div>
+
+            <button class="w-full py-3 text-xs font-bold uppercase tracking-wider text-white bg-brand-teal group-hover:bg-brand-tealBright rounded-xl transition-all flex items-center justify-center gap-2 shadow-sm pointer-events-none" data-project="07">
+              <span>View Work Sample</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Card: Travel & Itinerary Coordination -->
+        <div class="project-card project-modal-btn group cursor-pointer p-7 rounded-2xl bg-[#141414] border border-[#292929] hover:border-brand-teal/50 hover:bg-[#1C1C1C] transition-all duration-300 flex flex-col justify-between shadow-lg" data-project="08">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-5">
+              <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-brand-teal px-3 py-1 bg-brand-teal/10 rounded-full border border-brand-tealBorder/30">
+                Executive Support
+              </span>
+              <span class="text-[11px] font-mono text-brand-slate flex items-center gap-1 group-hover:text-brand-teal transition-colors">
+                Folder Sample <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </span>
+            </div>
+
+            <h3 class="text-xl font-bold text-white mb-3 group-hover:text-brand-teal transition-colors tracking-tight">
+              Travel &amp; Itinerary Coordination
+            </h3>
+            <p class="text-xs text-[#A7A7A7] leading-relaxed mb-6">
+              End-to-end executive travel planning including flight coordination, hotel booking, ground transport, and day-by-day itinerary documentation.
+            </p>
+          </div>
+
+          <div>
+            <div class="flex items-center gap-2 mb-6 pt-4 border-t border-[#292929]">
+              <span class="text-[11px] font-mono text-brand-slate mr-1">Tools:</span>
+              <div class="flex items-center gap-2">
+                <img src="./Tools/Microsoft_Office_Excel_(2025%E2%80%93present).svg.webp" alt="Microsoft Excel" class="w-6 h-6 object-contain" title="Microsoft Excel">
+                <img src="./Tools/GOOGLE%20Calendar.svg" alt="Google Calendar" class="w-6 h-6 object-contain" title="Google Calendar">
+              </div>
+            </div>
+
+            <button class="w-full py-3 text-xs font-bold uppercase tracking-wider text-white bg-brand-teal group-hover:bg-brand-tealBright rounded-xl transition-all flex items-center justify-center gap-2 shadow-sm pointer-events-none" data-project="08">
+              <span>View Work Sample</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Card: Operations & Task Management -->
+        <div class="project-card project-modal-btn group cursor-pointer p-7 rounded-2xl bg-[#141414] border border-[#292929] hover:border-brand-teal/50 hover:bg-[#1C1C1C] transition-all duration-300 flex flex-col justify-between shadow-lg" data-project="09">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-5">
+              <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-brand-teal px-3 py-1 bg-brand-teal/10 rounded-full border border-brand-tealBorder/30">
+                Operations Management
+              </span>
+              <span class="text-[11px] font-mono text-brand-slate flex items-center gap-1 group-hover:text-brand-teal transition-colors">
+                Folder Sample <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </span>
+            </div>
+
+            <h3 class="text-xl font-bold text-white mb-3 group-hover:text-brand-teal transition-colors tracking-tight">
+              Operations &amp; Task Management
+            </h3>
+            <p class="text-xs text-[#A7A7A7] leading-relaxed mb-6">
+              Centralized Monday.com task tracking, executive office operations boards, and administrative workflow management.
+            </p>
+          </div>
+
+          <div>
+            <div class="flex items-center gap-2 mb-6 pt-4 border-t border-[#292929]">
+              <span class="text-[11px] font-mono text-brand-slate mr-1">Tools:</span>
+              <div class="flex items-center gap-2">
+                <img src="./Tools/Microsoft_Office_Excel_(2025%E2%80%93present).svg.webp" alt="Microsoft Excel" class="w-6 h-6 object-contain" title="Microsoft Excel">
+              </div>
+            </div>
+
+            <button class="w-full py-3 text-xs font-bold uppercase tracking-wider text-white bg-brand-teal group-hover:bg-brand-tealBright rounded-xl transition-all flex items-center justify-center gap-2 shadow-sm pointer-events-none" data-project="09">
+              <span>View Work Sample</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CERTIFICATIONS SECTION
+  ============================================================ -->
+  <section id="certifications" class="sec-soft-blue py-24 border-b border-brand-border/40 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+        <div class="inline-flex items-center gap-2 text-xs font-mono font-bold tracking-widest text-brand-teal uppercase">
+          <i data-lucide="award" class="w-4 h-4"></i> Industry Qualifications
+        </div>
+        <h2 class="font-heading text-4xl sm:text-5xl text-brand-navy tracking-tight">
+          Industry Certifications
+        </h2>
+        <p class="text-brand-slate text-base font-light">
+          Verified professional certifications across Artificial Intelligence, Cloud Infrastructure, Cybersecurity, and Process Optimization.
+        </p>
+      </div>
+
+      <!-- Certifications Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- AWS Certified AI Practitioner -->
+        <div class="card-base p-6 rounded-2xl flex flex-col justify-between space-y-4 cert-card-hover">
+          <div class="flex items-start gap-4">
+            <div class="w-16 h-16 rounded-xl bg-brand-softBlue border border-brand-border p-2 flex items-center justify-center shrink-0 overflow-hidden shadow-sm">
+              <img src="./certificates/aws-certified-ai-practitioner.png" alt="AWS Certified AI Practitioner" class="w-full h-full object-contain cert-badge-img transition-transform duration-300">
+            </div>
+            <div class="space-y-1">
+              <span class="text-[10px] font-mono text-brand-teal uppercase font-bold px-2 py-0.5 rounded bg-brand-teal/10 border border-brand-tealBorder/30">AWS Credential</span>
+              <h3 class="text-base font-bold text-brand-navy leading-tight">AWS Certified AI Practitioner</h3>
+              <p class="text-xs text-brand-slate font-mono">Amazon Web Services</p>
+            </div>
+          </div>
+          <a href="https://www.credly.com/badges/c6bf247b-0eb9-45d4-af66-ca6f1b52c323/public_url" target="_blank" rel="noopener noreferrer" class="cert-verify-btn inline-flex items-center justify-between w-full px-4 py-2.5 rounded-xl bg-brand-softBlue hover:bg-brand-teal hover:text-white border border-brand-border text-brand-teal font-mono text-xs font-bold transition-all group/btn">
+            <span>Verify Badge on Credly</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5 group-hover/btn:translate-x-0.5 transition-transform"></i>
+          </a>
+        </div>
+
+        <!-- AWS Academy — Cloud Foundations -->
+        <div class="card-base p-6 rounded-2xl flex flex-col justify-between space-y-4 cert-card-hover">
+          <div class="flex items-start gap-4">
+            <div class="w-16 h-16 rounded-xl bg-brand-softBlue border border-brand-border p-2 flex items-center justify-center shrink-0 overflow-hidden shadow-sm">
+              <img src="./certificates/aws-academy-graduate-cloud-foundations-training-bad.png" alt="AWS Academy Graduate Cloud Foundations" class="w-full h-full object-contain cert-badge-img transition-transform duration-300">
+            </div>
+            <div class="space-y-1">
+              <span class="text-[10px] font-mono text-brand-teal uppercase font-bold px-2 py-0.5 rounded bg-brand-teal/10 border border-brand-tealBorder/30">AWS Academy</span>
+              <h3 class="text-base font-bold text-brand-navy leading-tight">AWS Academy Graduate - Cloud Foundations</h3>
+              <p class="text-xs text-brand-slate font-mono">Amazon Web Services</p>
+            </div>
+          </div>
+          <a href="https://www.credly.com/badges/4ab924f8-4b72-4233-bc6c-1c328b09828e/public_url" target="_blank" rel="noopener noreferrer" class="cert-verify-btn inline-flex items-center justify-between w-full px-4 py-2.5 rounded-xl bg-brand-softBlue hover:bg-brand-teal hover:text-white border border-brand-border text-brand-teal font-mono text-xs font-bold transition-all group/btn">
+            <span>Verify Badge on Credly</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5 group-hover/btn:translate-x-0.5 transition-transform"></i>
+          </a>
+        </div>
+
+        <!-- AWS Academy — Generative AI Foundations -->
+        <div class="card-base p-6 rounded-2xl flex flex-col justify-between space-y-4 cert-card-hover">
+          <div class="flex items-start gap-4">
+            <div class="w-16 h-16 rounded-xl bg-brand-softBlue border border-brand-border p-2 flex items-center justify-center shrink-0 overflow-hidden shadow-sm">
+              <img src="./certificates/aws-academy-graduate-generative-ai-foundations-trai.png" alt="AWS Academy Generative AI Foundations" class="w-full h-full object-contain cert-badge-img transition-transform duration-300">
+            </div>
+            <div class="space-y-1">
+              <span class="text-[10px] font-mono text-brand-teal uppercase font-bold px-2 py-0.5 rounded bg-brand-teal/10 border border-brand-tealBorder/30">AWS Academy</span>
+              <h3 class="text-base font-bold text-brand-navy leading-tight">AWS Academy Graduate - Generative AI Foundations</h3>
+              <p class="text-xs text-brand-slate font-mono">Amazon Web Services</p>
+            </div>
+          </div>
+          <a href="https://www.credly.com/badges/b31c0103-0feb-4f58-8943-06fe9a931a2d/public_url" target="_blank" rel="noopener noreferrer" class="cert-verify-btn inline-flex items-center justify-between w-full px-4 py-2.5 rounded-xl bg-brand-softBlue hover:bg-brand-teal hover:text-white border border-brand-border text-brand-teal font-mono text-xs font-bold transition-all group/btn">
+            <span>Verify Badge on Credly</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5 group-hover/btn:translate-x-0.5 transition-transform"></i>
+          </a>
+        </div>
+
+        <!-- AWS Cloud Quest: Cloud Practitioner -->
+        <div class="card-base p-6 rounded-2xl flex flex-col justify-between space-y-4 cert-card-hover">
+          <div class="flex items-start gap-4">
+            <div class="w-16 h-16 rounded-xl bg-brand-softBlue border border-brand-border p-2 flex items-center justify-center shrink-0 overflow-hidden shadow-sm">
+              <img src="./certificates/aws-cloud-quest-cloud-practitioner-training-badge.png" alt="AWS Cloud Quest Cloud Practitioner" class="w-full h-full object-contain cert-badge-img transition-transform duration-300">
+            </div>
+            <div class="space-y-1">
+              <span class="text-[10px] font-mono text-brand-teal uppercase font-bold px-2 py-0.5 rounded bg-brand-teal/10 border border-brand-tealBorder/30">AWS Quest</span>
+              <h3 class="text-base font-bold text-brand-navy leading-tight">AWS Cloud Quest: Cloud Practitioner</h3>
+              <p class="text-xs text-brand-slate font-mono">Amazon Web Services</p>
+            </div>
+          </div>
+          <a href="https://www.credly.com/badges/ff32c478-eee8-4165-a883-bf7f896def83/public_url" target="_blank" rel="noopener noreferrer" class="cert-verify-btn inline-flex items-center justify-between w-full px-4 py-2.5 rounded-xl bg-brand-softBlue hover:bg-brand-teal hover:text-white border border-brand-border text-brand-teal font-mono text-xs font-bold transition-all group/btn">
+            <span>Verify Badge on Credly</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5 group-hover/btn:translate-x-0.5 transition-transform"></i>
+          </a>
+        </div>
+
+        <!-- AWS Cloud Quest: Generative AI -->
+        <div class="card-base p-6 rounded-2xl flex flex-col justify-between space-y-4 cert-card-hover">
+          <div class="flex items-start gap-4">
+            <div class="w-16 h-16 rounded-xl bg-brand-softBlue border border-brand-border p-2 flex items-center justify-center shrink-0 overflow-hidden shadow-sm">
+              <img src="./certificates/aws-cloud-quest-generative-ai-practitioner-training.png" alt="AWS Cloud Quest Generative AI" class="w-full h-full object-contain cert-badge-img transition-transform duration-300">
+            </div>
+            <div class="space-y-1">
+              <span class="text-[10px] font-mono text-brand-teal uppercase font-bold px-2 py-0.5 rounded bg-brand-teal/10 border border-brand-tealBorder/30">AWS Quest</span>
+              <h3 class="text-base font-bold text-brand-navy leading-tight">AWS Cloud Quest: Generative AI Practitioner</h3>
+              <p class="text-xs text-brand-slate font-mono">Amazon Web Services</p>
+            </div>
+          </div>
+          <a href="https://www.credly.com/badges/96508744-1ce1-40cb-8c62-d0caf3ed0987/public_url" target="_blank" rel="noopener noreferrer" class="cert-verify-btn inline-flex items-center justify-between w-full px-4 py-2.5 rounded-xl bg-brand-softBlue hover:bg-brand-teal hover:text-white border border-brand-border text-brand-teal font-mono text-xs font-bold transition-all group/btn">
+            <span>Verify Badge on Credly</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5 group-hover/btn:translate-x-0.5 transition-transform"></i>
+          </a>
+        </div>
+
+        <!-- IBM Cloud Essentials -->
+        <div class="card-base p-6 rounded-2xl flex flex-col justify-between space-y-4 cert-card-hover">
+          <div class="flex items-start gap-4">
+            <div class="w-16 h-16 rounded-xl bg-brand-softBlue border border-brand-border p-2 flex items-center justify-center shrink-0 overflow-hidden shadow-sm">
+              <img src="./certificates/cloud-essentials.1.png" alt="IBM Cloud Essentials" class="w-full h-full object-contain cert-badge-img transition-transform duration-300">
+            </div>
+            <div class="space-y-1">
+              <span class="text-[10px] font-mono text-brand-teal uppercase font-bold px-2 py-0.5 rounded bg-brand-teal/10 border border-brand-tealBorder/30">IBM Certification</span>
+              <h3 class="text-base font-bold text-brand-navy leading-tight">IBM Cloud Essentials</h3>
+              <p class="text-xs text-brand-slate font-mono">IBM</p>
+            </div>
+          </div>
+          <a href="https://www.credly.com/badges/3de36a30-1ffb-4542-9ee1-5d0ca3462cae/public_url" target="_blank" rel="noopener noreferrer" class="cert-verify-btn inline-flex items-center justify-between w-full px-4 py-2.5 rounded-xl bg-brand-softBlue hover:bg-brand-teal hover:text-white border border-brand-border text-brand-teal font-mono text-xs font-bold transition-all group/btn">
+            <span>Verify Badge on Credly</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5 group-hover/btn:translate-x-0.5 transition-transform"></i>
+          </a>
+        </div>
+
+        <!-- Cisco Cybersecurity Essentials -->
+        <div class="card-base p-6 rounded-2xl flex flex-col justify-between space-y-4 cert-card-hover">
+          <div class="flex items-start gap-4">
+            <div class="w-16 h-16 rounded-xl bg-brand-softBlue border border-brand-border p-2 flex items-center justify-center shrink-0 overflow-hidden shadow-sm">
+              <img src="./certificates/cybersecurity-essentials.png" alt="Cisco Cybersecurity Essentials" class="w-full h-full object-contain cert-badge-img transition-transform duration-300">
+            </div>
+            <div class="space-y-1">
+              <span class="text-[10px] font-mono text-brand-teal uppercase font-bold px-2 py-0.5 rounded bg-brand-teal/10 border border-brand-tealBorder/30">Cisco Academy</span>
+              <h3 class="text-base font-bold text-brand-navy leading-tight">Cisco Cybersecurity Essentials</h3>
+              <p class="text-xs text-brand-slate font-mono">Cisco Systems</p>
+            </div>
+          </div>
+          <a href="https://www.credly.com/badges/f26e72a4-7dd4-4a18-8d64-5043dc084167/public_url" target="_blank" rel="noopener noreferrer" class="cert-verify-btn inline-flex items-center justify-between w-full px-4 py-2.5 rounded-xl bg-brand-softBlue hover:bg-brand-teal hover:text-white border border-brand-border text-brand-teal font-mono text-xs font-bold transition-all group/btn">
+            <span>Verify Badge on Credly</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5 group-hover/btn:translate-x-0.5 transition-transform"></i>
+          </a>
+        </div>
+
+        <!-- Cisco Networking Basics -->
+        <div class="card-base p-6 rounded-2xl flex flex-col justify-between space-y-4 cert-card-hover">
+          <div class="flex items-start gap-4">
+            <div class="w-16 h-16 rounded-xl bg-brand-softBlue border border-brand-border p-2 flex items-center justify-center shrink-0 overflow-hidden shadow-sm">
+              <img src="./certificates/networking-basics.png" alt="Cisco Networking Basics" class="w-full h-full object-contain cert-badge-img transition-transform duration-300">
+            </div>
+            <div class="space-y-1">
+              <span class="text-[10px] font-mono text-brand-teal uppercase font-bold px-2 py-0.5 rounded bg-brand-teal/10 border border-brand-tealBorder/30">Cisco Academy</span>
+              <h3 class="text-base font-bold text-brand-navy leading-tight">Cisco Networking Basics</h3>
+              <p class="text-xs text-brand-slate font-mono">Cisco Systems</p>
+            </div>
+          </div>
+          <a href="https://www.credly.com/badges/b19e95ff-ea2e-48f4-98ca-7da4abbdf38c/public_url" target="_blank" rel="noopener noreferrer" class="cert-verify-btn inline-flex items-center justify-between w-full px-4 py-2.5 rounded-xl bg-brand-softBlue hover:bg-brand-teal hover:text-white border border-brand-border text-brand-teal font-mono text-xs font-bold transition-all group/btn">
+            <span>Verify Badge on Credly</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5 group-hover/btn:translate-x-0.5 transition-transform"></i>
+          </a>
+        </div>
+
+        <!-- Lean Six Sigma -->
+        <div class="card-base p-6 rounded-2xl flex flex-col justify-between space-y-4 cert-card-hover">
+          <div class="flex items-start gap-4">
+            <div class="w-16 h-16 rounded-xl bg-brand-softBlue border border-brand-border p-2 flex items-center justify-center shrink-0 overflow-hidden shadow-sm">
+              <img src="./certificates/Lean%20Six%20Sigmma%20Certificate.png" alt="Lean Six Sigma White Belt" class="w-full h-full object-contain cert-badge-img transition-transform duration-300">
+            </div>
+            <div class="space-y-1">
+              <span class="text-[10px] font-mono text-brand-teal uppercase font-bold px-2 py-0.5 rounded bg-brand-teal/10 border border-brand-tealBorder/30">Process Excellence</span>
+              <h3 class="text-base font-bold text-brand-navy leading-tight">Lean Six Sigma White Belt</h3>
+              <p class="text-xs text-brand-slate font-mono">Process Improvement</p>
+            </div>
+          </div>
+          <div class="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-xl bg-brand-softBlue border border-brand-border text-brand-slate font-mono text-xs">
+            <span>Verified Certification</span>
+            <i data-lucide="check-circle" class="w-3.5 h-3.5 text-emerald-500"></i>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EDUCATION & HONORS
+  ============================================================ -->
+  <section id="education" class="sec-warm-white py-24 border-b border-brand-border/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-4xl mx-auto space-y-8">
+        <div>
+          <div class="inline-flex items-center gap-2 text-xs font-mono font-bold tracking-widest text-brand-teal uppercase mb-2">
+            <i data-lucide="graduation-cap" class="w-4 h-4"></i> Academic Distinction
+          </div>
+          <h2 class="font-heading text-4xl sm:text-5xl text-brand-navy">Education &amp; Honors</h2>
+        </div>
+
+        <div class="space-y-6">
+          <div class="card-base p-6 sm:p-8 rounded-2xl space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono text-brand-teal font-bold">2022 – 2026</span>
+              <span class="text-xs font-mono text-emerald-600 font-bold bg-emerald-50 px-2.5 py-0.5 rounded border border-emerald-200">CUM LAUDE</span>
+            </div>
+            <h3 class="text-xl font-bold text-brand-navy">B.S. Information Systems</h3>
+            <p class="text-xs text-brand-slate">University of Batangas • Batangas, Philippines</p>
+            <ul class="space-y-1.5 font-mono text-xs text-brand-slate pt-2">
+              <li class="flex items-center gap-2"><i data-lucide="star" class="w-3.5 h-3.5 text-brand-teal"></i> Dean's Lister (2022–2026)</li>
+              <li class="flex items-center gap-2"><i data-lucide="trophy" class="w-3.5 h-3.5 text-brand-teal"></i> Outstanding Student 2026</li>
+            </ul>
+          </div>
+
+          <div class="card-base p-6 sm:p-8 rounded-2xl space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono text-brand-teal font-bold">National Recognition</span>
+              <span class="text-xs font-mono text-brand-slate">Tech Competition</span>
+            </div>
+            <h3 class="text-lg font-bold text-brand-navy">Top 15 — Philippine Startup Challenge 9</h3>
+            <p class="text-xs text-brand-slate leading-relaxed">
+              Selected among top student startup innovators nationwide for technology business concept proposal and presentation.
+            </p>
+          </div>
+
+          <div class="card-base p-6 sm:p-8 rounded-2xl space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono text-brand-teal font-bold">Research Excellence</span>
+              <span class="text-xs font-mono text-brand-slate">Academic Symposium</span>
+            </div>
+            <h3 class="text-lg font-bold text-brand-navy">Best Paper Awardee</h3>
+            <p class="text-xs text-brand-slate leading-relaxed">
+              Awarded for outstanding systems analysis, methodology, and documentation in Information Systems research.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EXPERIENCE & BACKGROUND
+  ============================================================ -->
+  <section id="experience" class="sec-soft-blue py-24 border-b border-brand-border/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-4xl mx-auto space-y-8">
+        <div>
+          <div class="inline-flex items-center gap-2 text-xs font-mono font-bold tracking-widest text-brand-teal uppercase mb-2">
+            <i data-lucide="history" class="w-4 h-4"></i> Practical Background
+          </div>
+          <h2 class="font-heading text-4xl sm:text-5xl text-brand-navy">Experience &amp; Background</h2>
+        </div>
+
+        <div class="relative border-l-2 border-brand-border pl-6 sm:pl-8 space-y-8 ml-2">
+
+          <div class="relative group">
+            <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-white border-2 border-brand-teal flex items-center justify-center">
+              <span class="w-1.5 h-1.5 rounded-full bg-brand-teal"></span>
+            </div>
+
+            <div class="card-base p-6 sm:p-8 rounded-2xl space-y-2">
+              <div class="flex items-center justify-between font-mono text-xs">
+                <span class="text-brand-teal font-bold">2024 – PRESENT</span>
+                <span class="text-emerald-600 font-bold">Remote / Freelance</span>
+              </div>
+              <h3 class="text-lg font-bold text-brand-navy">Virtual Assistant &amp; AI Automation Specialist</h3>
+              <p class="text-xs text-brand-slate leading-relaxed">
+                Providing executive administrative support, managing calendar scheduling, data entry, research digests, and constructing custom Zapier/ChatGPT workflow automations for business clients.
+              </p>
+            </div>
+          </div>
+
+          <div class="relative group">
+            <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-white border-2 border-brand-border flex items-center justify-center">
+              <span class="w-1.5 h-1.5 rounded-full bg-brand-border"></span>
+            </div>
+
+            <div class="card-base p-6 sm:p-8 rounded-2xl space-y-2">
+              <div class="flex items-center justify-between font-mono text-xs">
+                <span class="text-brand-teal font-bold">2022 – 2026</span>
+                <span class="text-brand-slate">University Systems</span>
+              </div>
+              <h3 class="text-lg font-bold text-brand-navy">Information Systems Specialist &amp; Researcher</h3>
+              <p class="text-xs text-brand-slate leading-relaxed">
+                Led systems requirements analysis, process mapping, database design, and technical SOP documentation for university-level projects including UB PRIMS and MediCrypt.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       WHY WORK WITH ME (Navy dark section)
+  ============================================================ -->
+  <section id="highlights" class="sec-navy py-24 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+        <div class="inline-flex items-center gap-2 text-xs font-mono font-bold tracking-widest text-brand-teal uppercase">
+          <i data-lucide="shield-check" class="w-4 h-4"></i> Value Proposition
+        </div>
+        <h2 class="font-heading text-4xl sm:text-5xl text-white tracking-tight">
+          Why Work With Me
+        </h2>
+        <p class="text-brand-textMuted text-base font-light">
+          Six foundational principles that ensure high reliability, privacy, and tangible business value.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <div class="p-8 rounded-2xl space-y-4 border border-white/10" style="background:rgba(14,22,38,0.7);">
+          <div class="w-12 h-12 rounded-xl bg-brand-teal/10 border border-brand-tealBorder text-brand-teal flex items-center justify-center font-bold text-xl">
+            <i data-lucide="folder-kanban" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-xl font-bold text-white">Organized</h3>
+          <p class="text-xs text-brand-textMuted leading-relaxed">
+            I keep tasks, files, client information, calendars, and project deadlines structured so nothing ever slips through the cracks.
+          </p>
+        </div>
+
+        <div class="p-8 rounded-2xl space-y-4 border border-white/10" style="background:rgba(14,22,38,0.7);">
+          <div class="w-12 h-12 rounded-xl bg-brand-teal/10 border border-brand-tealBorder text-brand-teal flex items-center justify-center font-bold text-xl">
+            <i data-lucide="eye" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-xl font-bold text-white">Detail-Oriented</h3>
+          <p class="text-xs text-brand-textMuted leading-relaxed">
+            I focus on uncompromised accuracy and consistency across data entry, spreadsheet formulas, customer communication, and reporting.
+          </p>
+        </div>
+
+        <div class="p-8 rounded-2xl space-y-4 border border-white/10" style="background:rgba(14,22,38,0.7);">
+          <div class="w-12 h-12 rounded-xl bg-brand-teal/10 border border-brand-tealBorder text-brand-teal flex items-center justify-center font-bold text-xl">
+            <i data-lucide="laptop" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-xl font-bold text-white">Tech-Savvy</h3>
+          <p class="text-xs text-brand-textMuted leading-relaxed">
+            I adapt rapidly to modern digital tools, cloud workspaces, SaaS platforms, project management boards, and emerging AI solutions.
+          </p>
+        </div>
+
+        <div class="p-8 rounded-2xl space-y-4 border border-white/10" style="background:rgba(14,22,38,0.7);">
+          <div class="w-12 h-12 rounded-xl bg-brand-teal/10 border border-brand-tealBorder text-brand-teal flex items-center justify-center font-bold text-xl">
+            <i data-lucide="git-merge" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-xl font-bold text-white">Systems-Minded</h3>
+          <p class="text-xs text-brand-textMuted leading-relaxed">
+            My Information Systems academic foundation helps me analyze end-to-end business processes beyond simple one-off tasks.
+          </p>
+        </div>
+
+        <div class="p-8 rounded-2xl space-y-4 border border-white/10" style="background:rgba(14,22,38,0.7);">
+          <div class="w-12 h-12 rounded-xl bg-brand-teal/10 border border-brand-tealBorder text-brand-teal flex items-center justify-center font-bold text-xl">
+            <i data-lucide="zap" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-xl font-bold text-white">Automation-Oriented</h3>
+          <p class="text-xs text-brand-textMuted leading-relaxed">
+            I proactively spot manual, repetitive steps in daily workflows and recommend smart automation using Zapier, Make, and AI.
+          </p>
+        </div>
+
+        <div class="p-8 rounded-2xl space-y-4 border border-white/10" style="background:rgba(14,22,38,0.7);">
+          <div class="w-12 h-12 rounded-xl bg-brand-teal/10 border border-brand-tealBorder text-brand-teal flex items-center justify-center font-bold text-xl">
+            <i data-lucide="shield-check" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-xl font-bold text-white">Reliable</h3>
+          <p class="text-xs text-brand-textMuted leading-relaxed">
+            I communicate clearly, maintain confidentiality, respect business data privacy, and deliver completed work reliably on schedule.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT SECTION (Navy dark)
+  ============================================================ -->
+  <section id="contact" class="sec-navy py-24 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+
+      <!-- Section Headline -->
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+        <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full border border-white/10" style="background:rgba(14,22,38,0.7);">
+          <span class="relative flex h-2.5 w-2.5">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+          </span>
+          <span class="text-xs font-mono font-semibold tracking-wider text-emerald-400 uppercase">
+            OPEN FOR NEW CLIENT PROJECTS &amp; ROLES
+          </span>
+        </div>
+
+        <h2 class="font-heading text-4xl sm:text-6xl text-white tracking-tight leading-tight">
+          Let's Build Efficient <br>
+          <span class="text-brand-teal">
+            Workflows Together.
+          </span>
+        </h2>
+
+        <p class="text-brand-textMuted text-base sm:text-lg max-w-2xl mx-auto font-light leading-relaxed">
+          Skip the form — connect directly via Email or LinkedIn for instant response, project consultations, or VA role discussions.
+        </p>
+      </div>
+
+      <!-- Contact Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+
+        <!-- Email Card -->
+        <div class="p-8 lg:p-10 rounded-3xl space-y-6 flex flex-col justify-between group border border-white/10" style="background:rgba(14,22,38,0.75);">
+          <div class="space-y-6">
+            <div class="flex items-center justify-between">
+              <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-brand-teal to-brand-tealBright p-[2px] shadow-sm flex items-center justify-center shrink-0 overflow-hidden">
+                <div class="w-full h-full rounded-[14px] flex items-center justify-center p-2.5" style="background:#0e1626;">
+                  <img src="./gmail.png" alt="Gmail Logo" class="w-full h-full object-contain">
+                </div>
+              </div>
+              <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-brand-teal px-3 py-1 bg-brand-teal/10 rounded-full border border-brand-tealBorder/40 flex items-center gap-1.5">
+                <img src="./gmail.png" alt="Gmail" class="w-3.5 h-3.5 object-contain">
+                <span>PRIMARY CHANNEL</span>
+              </span>
+            </div>
+
+            <div>
+              <span class="text-xs font-mono text-brand-textSub uppercase block mb-1">Direct Email Address</span>
+              <h3 class="text-xl font-bold text-white group-hover:text-brand-teal transition-colors font-mono flex items-center gap-2.5 flex-wrap">
+                <span>nickajanebacsa@gmail.com</span>
+                <img src="./gmail.png" alt="Gmail Logo" class="w-6 h-6 object-contain inline-block shrink-0">
+              </h3>
+              <p class="text-xs text-brand-textMuted mt-3 leading-relaxed">
+                Send your task details, project scope, calendar scheduling needs, or VA role inquiry directly to my inbox. Response time is usually within 2–4 hours.
+              </p>
+            </div>
+          </div>
+
+          <a href="mailto:nickajanebacsa@gmail.com" class="w-full py-4 text-xs font-mono font-bold uppercase tracking-wider text-white bg-brand-teal hover:bg-brand-tealBright rounded-xl shadow-md transition-all flex items-center justify-center gap-2.5">
+            <img src="./gmail.png" alt="Gmail" class="w-4 h-4 object-contain">
+            <span>Send Email Directly</span>
+            <i data-lucide="send" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+        <!-- LinkedIn Card -->
+        <div class="p-8 lg:p-10 rounded-3xl space-y-6 flex flex-col justify-between group border border-white/10" style="background:rgba(14,22,38,0.75);">
+          <div class="space-y-6">
+            <div class="flex items-center justify-between">
+              <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-blue-500 to-blue-700 p-[2px] shadow-sm flex items-center justify-center shrink-0 overflow-hidden">
+                <div class="w-full h-full rounded-[14px] flex items-center justify-center p-2.5" style="background:#0e1626;">
+                  <img src="./LinkIn%20Logo.avif" alt="LinkedIn Logo" class="w-full h-full object-contain">
+                </div>
+              </div>
+              <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-blue-400 px-3 py-1 bg-blue-500/10 rounded-full border border-blue-500/30 flex items-center gap-1.5">
+                <img src="./LinkIn%20Logo.avif" alt="LinkedIn" class="w-3.5 h-3.5 object-contain">
+                <span>PROFESSIONAL NETWORK</span>
+              </span>
+            </div>
+
+            <div>
+              <span class="text-xs font-mono text-brand-textSub uppercase block mb-1">LinkedIn Direct Message</span>
+              <h3 class="text-xl font-bold text-white group-hover:text-blue-400 transition-colors font-mono flex items-center gap-2.5">
+                <span>Nicka Jane Bacsa</span>
+                <img src="./LinkIn%20Logo.avif" alt="LinkedIn Logo" class="w-6 h-6 object-contain inline-block shrink-0">
+              </h3>
+              <p class="text-xs text-brand-textMuted mt-3 leading-relaxed">
+                Connect on LinkedIn for professional DMs, quick messaging, full background review, and networking opportunities.
+              </p>
+            </div>
+          </div>
+
+          <a href="https://www.linkedin.com/in/nicka-jane-bacsa-ba464039a/" target="_blank" rel="noopener noreferrer" class="w-full py-4 text-xs font-mono font-bold uppercase tracking-wider text-white bg-blue-600 hover:bg-blue-500 rounded-xl shadow-md transition-all flex items-center justify-center gap-2.5 border border-blue-400/40">
+            <img src="./LinkIn%20Logo.avif" alt="LinkedIn Logo" class="w-4 h-4 object-contain">
+            <span>Message on LinkedIn</span>
+            <i data-lucide="external-link" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Location Banner -->
+      <div class="mt-12 max-w-5xl mx-auto p-6 rounded-2xl border border-white/10 flex flex-col md:flex-row items-center justify-between gap-4 font-mono text-xs" style="background:rgba(14,22,38,0.7);">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 flex items-center justify-center shrink-0">
+            <i data-lucide="globe" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <span class="text-white font-bold block">Location: Batangas, Philippines</span>
+            <span class="text-brand-textSub text-[11px]">Working Hours: Flexible across US, AU, UK &amp; APAC timezones</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 text-brand-teal font-bold bg-brand-black/60 px-4 py-2 rounded-xl border border-brand-tealBorder/30">
+          <i data-lucide="clock" class="w-4 h-4"></i> Fast Response Promised
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER (Navy)
+  ============================================================ -->
+  <footer class="border-t border-white/10 py-12 text-brand-textMuted text-xs" style="background:#172033;">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+
+      <div class="flex flex-col items-center md:items-start gap-1">
+        <a href="#home" class="font-heading text-2xl tracking-wider text-white hover:text-brand-teal transition-colors">
+          NICKA JANE BACSA
+        </a>
+        <p class="font-mono text-[11px] text-brand-teal">
+          Administrative &amp; Operations Virtual Assistant
+        </p>
+      </div>
+
+      <div class="flex items-center gap-6 font-mono text-xs">
+        <a href="https://www.linkedin.com/in/nicka-jane-bacsa-ba464039a/" target="_blank" rel="noopener noreferrer" class="hover:text-brand-teal transition-colors flex items-center gap-1.5">
+          <img src="./LinkIn%20Logo.avif" alt="LinkedIn Logo" class="w-3.5 h-3.5 object-contain">
+          <span>LinkedIn</span>
+        </a>
+        <a href="mailto:nickajanebacsa@gmail.com" class="hover:text-brand-teal transition-colors flex items-center gap-1.5">
+          <img src="./gmail.png" alt="Gmail Logo" class="w-3.5 h-3.5 object-contain">
+          <span>Email</span>
+        </a>
+        <a href="https://njb-eportfolio.netlify.app/" target="_blank" rel="noopener noreferrer" class="hover:text-brand-teal transition-colors">Main Portfolio</a>
+        <a href="#home" class="hover:text-brand-teal transition-colors flex items-center gap-1">
+          Back to Top <i data-lucide="arrow-up" class="w-3.5 h-3.5"></i>
+        </a>
+      </div>
+
+      <div class="font-mono text-[11px] text-brand-textSub text-center md:text-right">
+        © 2026 Nicka Jane D. Bacsa. All rights reserved.<br>
+        Built for Netlify Deployment.
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       PROJECT DETAIL MODAL OVERLAY
+  ============================================================ -->
+  <div id="project-modal-overlay" aria-modal="true" role="dialog" aria-label="Project Detail">
+    <div class="min-h-full flex items-start justify-center py-8 sm:py-12 px-4">
+      <div id="project-modal-container">
+
+        <!-- Teal top bar -->
+        <div class="modal-header-bar"></div>
+
+        <!-- Close Button -->
+        <button id="project-modal-close" aria-label="Close project detail">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+
+        <!-- Dynamic Modal Body (populated by JS) -->
+        <div id="project-modal-body" class="p-8 sm:p-10">
+          <!-- Populated dynamically -->
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       NETLIFY FORM DETECTION (Static HTML for Netlify Build Discovery)
+  ============================================================ -->
+  <form name="work-sample-upload" method="POST" data-netlify="true" enctype="multipart/form-data" class="hidden" aria-hidden="true" style="display:none;">
+    <input type="hidden" name="form-name" value="work-sample-upload">
+    <input type="text" name="projectCategory">
+    <input type="text" name="fileName">
+    <input type="file" name="file">
+  </form>
+
+  <!-- ============================================================
+       UPLOAD WORK SAMPLE MODAL OVERLAY
+  ============================================================ -->
+  <div id="upload-modal-overlay" class="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm hidden" aria-modal="true" role="dialog">
+    <div class="relative w-full max-w-lg bg-[#141414] border border-[#292929] rounded-2xl shadow-2xl overflow-hidden p-6 sm:p-8 text-white">
+      <div class="flex items-center justify-between pb-4 border-b border-[#292929] mb-5">
+        <div class="flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-lg bg-brand-teal/10 border border-brand-teal/30 flex items-center justify-center text-brand-teal">
+            <i data-lucide="upload-cloud" class="w-4 h-4"></i>
+          </div>
+          <h3 class="text-lg font-bold text-white font-heading">Upload Work Sample</h3>
+        </div>
+        <button id="upload-modal-close" type="button" class="text-gray-400 hover:text-white p-1 rounded-lg hover:bg-white/10 transition-colors">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <form id="portfolio-upload-form" class="space-y-4">
+        <div>
+          <label for="upload-category" class="block text-xs font-mono font-bold uppercase tracking-wider text-gray-300 mb-1.5">Target Category</label>
+          <select id="upload-category" name="projectCategory" required class="w-full px-3.5 py-2.5 rounded-xl bg-[#1C1C1C] border border-[#333] text-white text-xs font-mono focus:border-brand-teal focus:outline-none transition-colors">
+            <option value="01">01 — Calendar &amp; Scheduling</option>
+            <option value="02">02 — Email Management</option>
+            <option value="03">03 — File &amp; Document Management</option>
+            <option value="04">04 — Client &amp; Follow-Up Management</option>
+            <option value="05">05 — CRM — Client &amp; Order Management</option>
+            <option value="07">07 — SOP &amp; Process Documentation</option>
+            <option value="08">08 — Travel &amp; Itinerary Coordination</option>
+            <option value="09">09 — Operations &amp; Task Management</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="upload-file" class="block text-xs font-mono font-bold uppercase tracking-wider text-gray-300 mb-1.5">Select File (.png, .jpg, .xlsx, .pdf, etc.)</label>
+          <div class="relative border-2 border-dashed border-[#333] hover:border-brand-teal/60 rounded-xl p-6 text-center bg-[#181818] transition-colors cursor-pointer" id="upload-dropzone">
+            <input type="file" id="upload-file" name="file" accept=".png,.jpg,.jpeg,.webp,.jfif,.gif,.xlsx,.xls,.csv,.pdf,.docx" required class="absolute inset-0 w-full h-full opacity-0 cursor-pointer">
+            <div class="space-y-2 pointer-events-none">
+              <i data-lucide="file-up" class="w-8 h-8 text-brand-teal mx-auto"></i>
+              <p class="text-xs font-medium text-gray-200" id="upload-file-label">Click or drag file here to upload</p>
+              <p class="text-[10px] font-mono text-gray-400">Supported: PNG, JPG, WEBP, XLSX, XLS, CSV, PDF (Max 10MB)</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="upload-status" class="hidden text-xs font-mono p-3 rounded-lg border"></div>
+
+        <div class="pt-3 flex items-center justify-end gap-3 border-t border-[#292929]">
+          <button type="button" id="upload-cancel-btn" class="px-4 py-2.5 rounded-xl text-xs font-mono font-bold text-gray-400 hover:text-white hover:bg-white/5 transition-colors">Cancel</button>
+          <button type="submit" id="upload-submit-btn" class="px-5 py-2.5 rounded-xl text-xs font-mono font-bold uppercase tracking-wider text-white bg-brand-teal hover:bg-brand-tealBright shadow-md transition-all flex items-center gap-2">
+            <span>Upload File</span>
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
